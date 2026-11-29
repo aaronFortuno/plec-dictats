@@ -1,0 +1,37 @@
+{
+  "id": "es005-four-rhythms-v1",
+  "status": "needs-audio-review",
+  "reviewedAt": "2026-11-29T08:30:16.083Z",
+  "publishPilot": false,
+  "regenerationAuthorized": false,
+  "requestHash": "4d284e927c926115faabe975ce58247519a2212f3cdb47e84879961c4208a5e9",
+  "planHash": "330aa6f066fee04bcbaee0510d68b387aa3f5b48c2638fddd1f743af9b49efb7",
+  "rawSha256": "060eb823c4b2396fc344199d34d54c20d71b660625c2b1974056c2c2048d30fd",
+  "affectedVariants": [
+    "r45"
+  ],
+  "affectedFragments": [
+    1,
+    2
+  ],
+  "reason": "La lectura r45 omet la primera frase i la seva locució de puntuació. No es publiquen quatre variants com si fossin completes ni es repeteix la síntesi.",
+  "expectedText": "En el barrio han preparado una biblioteca viajera.",
+  "expectedCue": "Punto y seguido",
+  "evidence": {
+    "alignment": "local Vosk Spanish",
+    "unmatchedSpokenTokens": [
+      85,
+      95
+    ],
+    "previousRenditionFinalCueEnd": 64.68,
+    "nextRecognizedText": "Cada viernes",
+    "nextRecognizedStart": 65.37,
+    "availableGapSeconds": 0.69,
+    "firstSentenceRecognizedAt": [
+      0.3,
+      111.15,
+      162.54
+    ],
+    "note": "Només tres aparicions de la primera frase entre les quatre lectures. La separació disponible no pot contenir la frase absent. Cap aprovació de pronunciació de les altres versions."
+  }
+}

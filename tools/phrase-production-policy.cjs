@@ -11,4 +11,9 @@ function recorded(item,record,receipt){
  if(!record||!receipt||record.requestHash!==item.requestHash||record.planHash!==item.planHash||receipt.requestHash!==item.requestHash||receipt.planHash!==item.planHash||receipt.rawSha256!==record.rawSha256||receipt.newSynthesisRequests!==1)throw Error('El registre o rebut publicat no correspon al lot aprovat. Cap petició nova.');
  return true;
 }
-module.exports={slot,recorded};
+function held(item,attempt,hold){
+ if(!hold)return false;
+ if(hold.status!=='needs-audio-review'||hold.publishPilot!==false||hold.regenerationAuthorized!==false||!hold.reason||attempt?.status!=='received'||attempt.requestHash!==item.requestHash||attempt.planHash!==item.planHash||hold.requestHash!==item.requestHash||hold.planHash!==item.planHash||hold.rawSha256!==attempt.rawSha256)throw Error('El lot apartat no correspon a una presa rebuda i identificada.');
+ return true;
+}
+module.exports={slot,recorded,held};
