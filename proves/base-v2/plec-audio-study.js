@@ -1,8 +1,8 @@
-import { mountAudioRate } from './audio-rate.js?v=0.14.0';
-import { mountAudioStudy } from './audio-study.js?v=0.14.0';
+import { mountAudioRate } from './audio-rate.js?v=0.15.0';
+import { mountAudioStudy } from './audio-study.js?v=0.15.0';
 import { drawStudyWords, phraseSamples, phraseStudyParts, plecStudyLink, plecStudySettings, studyWritingPause, varieties,
-  wordCounts, wordGroups, wordRates, phraseRates } from './plec-study-data.js?v=0.14.0';
-import { mountStudyPlayback, plecStudySteps, sampleAudio } from './study-playback.js?v=0.14.0';
+  wordCounts, wordGroups, wordRates, phraseRates } from './plec-study-data.js?v=0.15.0';
+import { mountStudyPlayback, plecStudySteps, sampleAudio } from './study-playback.js?v=0.15.0';
 
 const study = mountAudioStudy();
 const { form, play, progress } = study;

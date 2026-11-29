@@ -5,6 +5,7 @@
   --of-shell-width: 1680px;
   --of-gap: 12px;
   --of-motion: 220ms;
+  --of-tooltip-delay: 750ms;
   --of-ease: ease;
   --of-ui-font: system-ui, sans-serif;
   --of-title-font: Georgia, 'Times New Roman', serif;
@@ -61,6 +62,40 @@
 .of-footer .of-footer-action:is(:hover, :focus-visible) { color: var(--of-text); }
 .of-footer-action .of-icon { flex: none; inline-size: 15px; block-size: 15px; }
 .of-footer-action:is(:hover, :focus-visible) .of-footer-label { text-decoration: underline; text-underline-offset: 3px; }
+
+.of-tooltip {
+  --of-tooltip-gap: 7px;
+  --of-tooltip-shift: -3px;
+  position: fixed;
+  inset: auto;
+  box-sizing: border-box;
+  inline-size: max-content;
+  max-inline-size: min(18rem, calc(100vw - 16px));
+  margin: 0;
+  padding: 5px 8px;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--of-border);
+  border-radius: 8px;
+  background: var(--of-surface);
+  color: var(--of-text);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 14%);
+  font: 400 .75rem/1.4 var(--of-ui-font);
+  letter-spacing: normal;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(var(--of-tooltip-shift));
+  transition: opacity var(--of-motion) var(--of-ease), transform var(--of-motion) var(--of-ease),
+    display var(--of-motion) allow-discrete, overlay var(--of-motion) allow-discrete;
+}
+.of-tooltip[data-side="above"] { --of-tooltip-shift: 3px; }
+.of-tooltip:popover-open { opacity: 1; transform: none; pointer-events: auto; }
+.of-tooltip::before { position: absolute; inset-inline: 0; block-size: var(--of-tooltip-gap); content: ''; }
+.of-tooltip[data-side="below"]::before { inset-block-end: 100%; }
+.of-tooltip[data-side="above"]::before { inset-block-start: 100%; }
+@starting-style {
+  .of-tooltip:popover-open { opacity: 0; transform: translateY(var(--of-tooltip-shift)); }
+}
 
 #project-license { --of-dialog-width: 30rem; }
 .of-license-body { display: grid; gap: 14px; }
@@ -277,5 +312,5 @@
 }
 
 @media print {
-  .of-header, .of-footer, .of-v4v, .of-dialog, .of-popup { display: none !important; }
+  .of-header, .of-footer, .of-v4v, .of-dialog, .of-popup, .of-tooltip { display: none !important; }
 }

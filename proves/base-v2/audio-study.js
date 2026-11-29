@@ -1,6 +1,8 @@
-import { createThemePreference } from './interface-preferences.js?v=0.14.0';
+import { createThemePreference } from './interface-preferences.js?v=0.15.0';
+import { mountTooltips } from './tooltips.js?v=0.15.0';
 
 export function mountStudyTheme() {
+  mountTooltips();
   const { project } = document.body.dataset;
   const theme = createThemePreference(`ortografi:preview:${project}:theme`, { initialKey: project === 'sentit' ? 'sentit-theme' : 'plec-appearance-v1' });
   const themeButton = document.getElementById('audio-theme');
