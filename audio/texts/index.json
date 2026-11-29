@@ -14196,5 +14196,767 @@
         ]
       }
     }
+  },
+  "es-text-010-v1": {
+    "voice": "Aoede",
+    "model": "gemini-3.8-flash-tts",
+    "language": "es",
+    "variety": "es-es",
+    "status": "pending-listening",
+    "pronunciationValidated": false,
+    "sourceTextSha256": "c52cb0c22b25198ae1495fe2bb0234beca9c0b3535068316b97d18213d1f0d7b",
+    "planHash": "c17e6f3ef1e44d1b9530e012c92b7d1bbec1614daa957ce760fc4dcacb00c3ff",
+    "requestHash": "ac2b38b111dad810357cc37c6ba45611fa83f6c2d6496de6e05135fae5373b75",
+    "rawSha256": "7ad54a80370d7416d9d8ded962ffa607b7ed7f79f5ead493d575717a9b9de9aa",
+    "seconds": 198.54,
+    "coverage": 0.9941176470588236,
+    "timing": "editorial-word-ranges+local-vosk+quiet-window",
+    "variants": {
+      "r23": {
+        "label": "2–3 palabras",
+        "path": "assets/audio/texts/es/es010-four-v1/r23.mp3",
+        "seconds": 58.005,
+        "sha256": "50f05cc7eedbea82e7555d7b19005519e80ae38a2e4d3a1a792203f142cb8cc4",
+        "bytes": 464684,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "La niña",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 2,
+            "start": 0,
+            "end": 1.185,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "y su compañero",
+            "paragraph": 1,
+            "startWord": 3,
+            "endWord": 5,
+            "start": 1.185,
+            "end": 3.195,
+            "cues": []
+          },
+          {
+            "number": 3,
+            "text": "diseñan una casa",
+            "paragraph": 1,
+            "startWord": 6,
+            "endWord": 8,
+            "start": 3.195,
+            "end": 5.565,
+            "cues": []
+          },
+          {
+            "number": 4,
+            "text": "de cartón.",
+            "paragraph": 1,
+            "startWord": 9,
+            "endWord": 10,
+            "start": 5.565,
+            "end": 8.58,
+            "cues": [
+              {
+                "afterWord": 10,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Recortan cuatro paredes",
+            "paragraph": 1,
+            "startWord": 11,
+            "endWord": 13,
+            "start": 8.58,
+            "end": 11.16,
+            "cues": []
+          },
+          {
+            "number": 6,
+            "text": "y dejan",
+            "paragraph": 1,
+            "startWord": 14,
+            "endWord": 15,
+            "start": 11.16,
+            "end": 12.27,
+            "cues": []
+          },
+          {
+            "number": 7,
+            "text": "una ventana pequeña",
+            "paragraph": 1,
+            "startWord": 16,
+            "endWord": 18,
+            "start": 12.27,
+            "end": 14.055,
+            "cues": []
+          },
+          {
+            "number": 8,
+            "text": "en cada lado.",
+            "paragraph": 1,
+            "startWord": 19,
+            "endWord": 21,
+            "start": 14.055,
+            "end": 17.115,
+            "cues": [
+              {
+                "afterWord": 21,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "text": "Después, preparan",
+            "paragraph": 2,
+            "startWord": 22,
+            "endWord": 23,
+            "start": 17.115,
+            "end": 21.165,
+            "cues": [
+              {
+                "afterWord": 22,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "text": "un techo ancho",
+            "paragraph": 2,
+            "startWord": 24,
+            "endWord": 26,
+            "start": 21.165,
+            "end": 23.19,
+            "cues": []
+          },
+          {
+            "number": 11,
+            "text": "y una chimenea",
+            "paragraph": 2,
+            "startWord": 27,
+            "endWord": 29,
+            "start": 23.19,
+            "end": 25.215,
+            "cues": []
+          },
+          {
+            "number": 12,
+            "text": "con un tubo",
+            "paragraph": 2,
+            "startWord": 30,
+            "endWord": 32,
+            "start": 25.215,
+            "end": 27.075,
+            "cues": []
+          },
+          {
+            "number": 13,
+            "text": "de papel.",
+            "paragraph": 2,
+            "startWord": 33,
+            "endWord": 34,
+            "start": 27.075,
+            "end": 30.69,
+            "cues": [
+              {
+                "afterWord": 34,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "text": "Pegan las piezas",
+            "paragraph": 2,
+            "startWord": 35,
+            "endWord": 37,
+            "start": 30.69,
+            "end": 32.79,
+            "cues": []
+          },
+          {
+            "number": 15,
+            "text": "y esperan",
+            "paragraph": 2,
+            "startWord": 38,
+            "endWord": 39,
+            "start": 32.79,
+            "end": 34.62,
+            "cues": []
+          },
+          {
+            "number": 16,
+            "text": "a que se sequen.",
+            "paragraph": 2,
+            "startWord": 40,
+            "endWord": 43,
+            "start": 34.62,
+            "end": 38.325,
+            "cues": [
+              {
+                "afterWord": 43,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "text": "Al día siguiente,",
+            "paragraph": 3,
+            "startWord": 44,
+            "endWord": 46,
+            "start": 38.325,
+            "end": 41.595,
+            "cues": [
+              {
+                "afterWord": 46,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "text": "añaden un camino",
+            "paragraph": 3,
+            "startWord": 47,
+            "endWord": 49,
+            "start": 41.595,
+            "end": 43.695,
+            "cues": []
+          },
+          {
+            "number": 19,
+            "text": "de piedras",
+            "paragraph": 3,
+            "startWord": 50,
+            "endWord": 51,
+            "start": 43.695,
+            "end": 45.42,
+            "cues": []
+          },
+          {
+            "number": 20,
+            "text": "y colocan la casa",
+            "paragraph": 3,
+            "startWord": 52,
+            "endWord": 55,
+            "start": 45.42,
+            "end": 47.385,
+            "cues": []
+          },
+          {
+            "number": 21,
+            "text": "junto a otras construcciones.",
+            "paragraph": 3,
+            "startWord": 56,
+            "endWord": 59,
+            "start": 47.385,
+            "end": 51.6,
+            "cues": [
+              {
+                "afterWord": 59,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "text": "Han creado",
+            "paragraph": 3,
+            "startWord": 60,
+            "endWord": 61,
+            "start": 51.6,
+            "end": 53.265,
+            "cues": []
+          },
+          {
+            "number": 23,
+            "text": "un pequeño pueblo",
+            "paragraph": 3,
+            "startWord": 62,
+            "endWord": 64,
+            "start": 53.265,
+            "end": 55.02,
+            "cues": []
+          },
+          {
+            "number": 24,
+            "text": "en clase.",
+            "paragraph": 3,
+            "startWord": 65,
+            "endWord": 66,
+            "start": 55.02,
+            "end": 58.005,
+            "cues": [
+              {
+                "afterWord": 66,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r45": {
+        "label": "4–5 palabras",
+        "path": "assets/audio/texts/es/es010-four-v1/r45.mp3",
+        "seconds": 50.115,
+        "sha256": "75086c5487f6a88610c0b679a274447d30496cb9f667d442b58ec3e24d6f4b55",
+        "bytes": 401708,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "La niña y su compañero",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 5,
+            "start": 0,
+            "end": 2.88,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "diseñan una casa de cartón.",
+            "paragraph": 1,
+            "startWord": 6,
+            "endWord": 10,
+            "start": 2.88,
+            "end": 7.38,
+            "cues": [
+              {
+                "afterWord": 10,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Recortan cuatro paredes y dejan",
+            "paragraph": 1,
+            "startWord": 11,
+            "endWord": 15,
+            "start": 7.38,
+            "end": 11.25,
+            "cues": []
+          },
+          {
+            "number": 4,
+            "text": "una ventana pequeña en cada lado.",
+            "paragraph": 1,
+            "startWord": 16,
+            "endWord": 21,
+            "start": 11.25,
+            "end": 16.65,
+            "cues": [
+              {
+                "afterWord": 21,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Después, preparan un techo ancho",
+            "paragraph": 2,
+            "startWord": 22,
+            "endWord": 26,
+            "start": 16.65,
+            "end": 21.945,
+            "cues": [
+              {
+                "afterWord": 22,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "y una chimenea",
+            "paragraph": 2,
+            "startWord": 27,
+            "endWord": 29,
+            "start": 21.945,
+            "end": 23.73,
+            "cues": []
+          },
+          {
+            "number": 7,
+            "text": "con un tubo de papel.",
+            "paragraph": 2,
+            "startWord": 30,
+            "endWord": 34,
+            "start": 23.73,
+            "end": 27.555,
+            "cues": [
+              {
+                "afterWord": 34,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "text": "Pegan las piezas y esperan",
+            "paragraph": 2,
+            "startWord": 35,
+            "endWord": 39,
+            "start": 27.555,
+            "end": 30.315,
+            "cues": []
+          },
+          {
+            "number": 9,
+            "text": "a que se sequen.",
+            "paragraph": 2,
+            "startWord": 40,
+            "endWord": 43,
+            "start": 30.315,
+            "end": 34.185,
+            "cues": [
+              {
+                "afterWord": 43,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "text": "Al día siguiente,",
+            "paragraph": 3,
+            "startWord": 44,
+            "endWord": 46,
+            "start": 34.185,
+            "end": 37.395,
+            "cues": [
+              {
+                "afterWord": 46,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "text": "añaden un camino de piedras",
+            "paragraph": 3,
+            "startWord": 47,
+            "endWord": 51,
+            "start": 37.395,
+            "end": 39.885,
+            "cues": []
+          },
+          {
+            "number": 12,
+            "text": "y colocan la casa",
+            "paragraph": 3,
+            "startWord": 52,
+            "endWord": 55,
+            "start": 39.885,
+            "end": 41.925,
+            "cues": []
+          },
+          {
+            "number": 13,
+            "text": "junto a otras construcciones.",
+            "paragraph": 3,
+            "startWord": 56,
+            "endWord": 59,
+            "start": 41.925,
+            "end": 45.765,
+            "cues": [
+              {
+                "afterWord": 59,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "text": "Han creado un pequeño pueblo en clase.",
+            "paragraph": 3,
+            "startWord": 60,
+            "endWord": 66,
+            "start": 45.765,
+            "end": 50.115,
+            "cues": [
+              {
+                "afterWord": 66,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r68": {
+        "label": "6–8 palabras",
+        "path": "assets/audio/texts/es/es010-four-v1/r68.mp3",
+        "seconds": 44.41362,
+        "sha256": "eb380693ab27bdcd72051965427880636759a38687df62717e6985e182cf55ec",
+        "bytes": 356012,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "La niña y su compañero",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 5,
+            "start": 0,
+            "end": 2.67,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "diseñan una casa de cartón.",
+            "paragraph": 1,
+            "startWord": 6,
+            "endWord": 10,
+            "start": 2.67,
+            "end": 7.41,
+            "cues": [
+              {
+                "afterWord": 10,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Recortan cuatro paredes y dejan",
+            "paragraph": 1,
+            "startWord": 11,
+            "endWord": 15,
+            "start": 7.41,
+            "end": 11.34,
+            "cues": []
+          },
+          {
+            "number": 4,
+            "text": "una ventana pequeña en cada lado.",
+            "paragraph": 1,
+            "startWord": 16,
+            "endWord": 21,
+            "start": 11.34,
+            "end": 15.39,
+            "cues": [
+              {
+                "afterWord": 21,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Después, preparan un techo ancho",
+            "paragraph": 2,
+            "startWord": 22,
+            "endWord": 26,
+            "start": 15.39,
+            "end": 19.755,
+            "cues": [
+              {
+                "afterWord": 22,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "y una chimenea con un tubo de papel.",
+            "paragraph": 2,
+            "startWord": 27,
+            "endWord": 34,
+            "start": 19.755,
+            "end": 23.955,
+            "cues": [
+              {
+                "afterWord": 34,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "text": "Pegan las piezas y esperan a que se sequen.",
+            "paragraph": 2,
+            "startWord": 35,
+            "endWord": 43,
+            "start": 23.955,
+            "end": 28.26004,
+            "cues": [
+              {
+                "afterWord": 43,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "text": "Al día siguiente, añaden un camino de piedras",
+            "paragraph": 3,
+            "startWord": 44,
+            "endWord": 51,
+            "start": 28.26004,
+            "end": 34.24504,
+            "cues": [
+              {
+                "afterWord": 46,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "text": "y colocan la casa junto a otras construcciones.",
+            "paragraph": 3,
+            "startWord": 52,
+            "endWord": 59,
+            "start": 34.24504,
+            "end": 39.90004,
+            "cues": [
+              {
+                "afterWord": 59,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "text": "Han creado un pequeño pueblo en clase.",
+            "paragraph": 3,
+            "startWord": 60,
+            "endWord": 66,
+            "start": 39.90004,
+            "end": 44.41362,
+            "cues": [
+              {
+                "afterWord": 66,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r912": {
+        "label": "9–12 palabras",
+        "path": "assets/audio/texts/es/es010-four-v1/r912.mp3",
+        "seconds": 46.00637,
+        "sha256": "2419c1f1aa0f42bf8ca874ec485b46d8edf3b782a9c1c5dd943e368d368982ac",
+        "bytes": 368684,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "La niña y su compañero diseñan una casa de cartón.",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 10,
+            "start": 0,
+            "end": 6.46642,
+            "cues": [
+              {
+                "afterWord": 10,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "text": "Recortan cuatro paredes y dejan una ventana pequeña en cada lado.",
+            "paragraph": 1,
+            "startWord": 11,
+            "endWord": 21,
+            "start": 6.46642,
+            "end": 13.92142,
+            "cues": [
+              {
+                "afterWord": 21,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Después, preparan un techo ancho y una chimenea con un tubo de papel.",
+            "paragraph": 2,
+            "startWord": 22,
+            "endWord": 34,
+            "start": 13.92142,
+            "end": 24.36142,
+            "cues": [
+              {
+                "afterWord": 22,
+                "text": "Coma"
+              },
+              {
+                "afterWord": 34,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "Pegan las piezas y esperan a que se sequen.",
+            "paragraph": 2,
+            "startWord": 35,
+            "endWord": 43,
+            "start": 24.36142,
+            "end": 29.92642,
+            "cues": [
+              {
+                "afterWord": 43,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Al día siguiente, añaden un camino de piedras",
+            "paragraph": 3,
+            "startWord": 44,
+            "endWord": 51,
+            "start": 29.92642,
+            "end": 36.25637,
+            "cues": [
+              {
+                "afterWord": 46,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "y colocan la casa junto a otras construcciones.",
+            "paragraph": 3,
+            "startWord": 52,
+            "endWord": 59,
+            "start": 36.25637,
+            "end": 41.94137,
+            "cues": [
+              {
+                "afterWord": 59,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "text": "Han creado un pequeño pueblo en clase.",
+            "paragraph": 3,
+            "startWord": 60,
+            "endWord": 66,
+            "start": 41.94137,
+            "end": 46.00637,
+            "cues": [
+              {
+                "afterWord": 66,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 }
