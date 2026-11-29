@@ -48,3 +48,5 @@ El docent ha aprovat les escaletes i ha autoritzat explícitament CA007–CA012 
 Resultat del 28/11: deu lots rebuts i publicats (CA007–CA012, ES001–ES004), 40 MP3 nous. ES005–ES012 pendents de la quota següent. S’ha deixat la cua local amb `--run-authorized-queue --publish` en espera; comprovar sempre el PID propi i `output/audio/phrase-production-v1/status.json` abans de reprendre. Els rebuts públics també impedeixen reenviaments si una còpia del repositori no té els WAV locals. No retirar cap lock d’un procés viu ni iniciar un segon executor.
 
 29/11: ES005 rebut a les 09:00:54, però r45 omet la primera frase i no s’ha publicat. Presa apartada amb ID i SHA a `audio/texts/batches/es005-four-rhythms-v1-hold.json`; no regenerar-la sense nova autorització. La cua ha de continuar amb ES006–ES012 i acabar com `completed-with-held-batches` si ES005 continua pendent, mai com si els divuit lots fossin publicats.
+
+ES006 publicat el 29/11. ES007 també apartat: r912 omet la primera frase; vegeu `es007-four-rhythms-v1-hold.json`. No regenerar ES005 ni ES007 sense una nova autorització. Continuar els altres lots rebuts/pendents sense repetir enviaments.

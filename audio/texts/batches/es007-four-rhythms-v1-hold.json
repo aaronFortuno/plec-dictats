@@ -1,0 +1,30 @@
+{
+  "id": "es007-four-rhythms-v1",
+  "status": "needs-audio-review",
+  "reviewedAt": "2026-11-29T08:39:53.445Z",
+  "publishPilot": false,
+  "regenerationAuthorized": false,
+  "requestHash": "c556f74561b473d8a73a94a8c53bf9a4f629d067f700edb49b9ef37b7cdd7781",
+  "planHash": "a24cdeeda5c42f56e689bb93e6c7af715454edcea87d90a8f5bf2044fbc4761b",
+  "rawSha256": "9319280d8da3e39d9ecd515afda3254ac7f3f6a9432ef370ad822d4f05e0b148",
+  "affectedVariants": [
+    "r912"
+  ],
+  "affectedFragments": [
+    1
+  ],
+  "reason": "La lectura r912 omet la primera frase. No es publica com un dictat complet ni es repeteix la síntesi.",
+  "expectedText": "Quique prepara un almuerzo para compartir en el parque.",
+  "evidence": {
+    "alignment": "local Vosk Spanish",
+    "unmatchedSpokenTokens": [
+      247,
+      255
+    ],
+    "previousRenditionFinalCueEnd": 168.9,
+    "nextRecognizedText": "Punto y seguido",
+    "nextRecognizedStart": 169.59,
+    "availableGapSeconds": 0.69,
+    "note": "Nou mots absents entre dos avisos de puntuació separats per 0,69 s. Cap validació de pronunciació de les altres versions."
+  }
+}
