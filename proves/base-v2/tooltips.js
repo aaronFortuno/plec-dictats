@@ -1,7 +1,7 @@
 const selector = [
   'button', 'a[href]', 'summary', 'select', 'textarea', 'input:not([type="hidden"])', 'audio[controls]', 'video[controls]',
   '[role="button"]', '[role="link"]', '[role="switch"]', '[role="checkbox"]', '[role="radio"]',
-  '[role="slider"]', '[role="tab"]', '[role^="menuitem"]', '[role="option"]:not(option)',
+  '[role="slider"]', '[role="combobox"]', '[role="tab"]', '[role^="menuitem"]', '[role="option"]:not(option)',
   '[contenteditable]:not([contenteditable="false"])', '[data-of-tooltip]', '[title]',
 ].join(',');
 
