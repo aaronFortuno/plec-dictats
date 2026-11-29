@@ -1,0 +1,15 @@
+{
+  "requestHash": "cee93677b88a3a84a8d9a94afd27f4a18d0b7124fb73466125efc8ad7d56b3bf",
+  "rawSha256": "aa55d2b3ff9c0ed5bd60306a841072a5dc05cc6280acaefaf87d0afb0107117c",
+  "boundaries": [
+    {
+      "variant": "r23",
+      "fragment": 10,
+      "afterToken": 33,
+      "time": 26.7,
+      "status": "pending-listening",
+      "note": "La presa enllaça busca amb un pingüino sense pausa. Frontera estimada entre els dos mots pel reconeixement local, pendent d’audició F10–F11. És un punt d’aturada del reproductor dins del mateix MP3; no s’elimina ni s’enganxa àudio."
+    }
+  ],
+  "tokens": []
+}
