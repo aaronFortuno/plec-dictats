@@ -1,5 +1,6 @@
 (function (root) {
   'use strict';
+  const printDefaults = root.OrtografiPrintDefaults ?? (typeof module !== 'undefined' ? require('./ortografi-base/print-defaults.js') : null);
   const printable = value => value.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-').replace(/[^\x20-\x7e\xa0-\xff€]/g, '?');
   async function build(options, library = root.PDFLib, core = root.PlecCore) {
     if (!library) throw new Error('No s’ha carregat l’eina de PDF. Torna a obrir el web.');
@@ -53,7 +54,7 @@
     const landscape = orientation === 'landscape';
     const width = (landscape ? 297 : 210) * ptPerMm;
     const height = (landscape ? 210 : 297) * ptPerMm;
-    const margin = 40;
+    const margin = printDefaults.margin * ptPerMm;
     const columnGap = 18;
     fontSize = Math.min(30, Math.max(10, Number(fontSize) || 16));
     columns = Math.min(4, Math.max(1, Math.round(Number(columns) || 3)));
@@ -80,8 +81,8 @@
       const caption = [group.label, subtitle(group.entries.length)].filter(Boolean).join(' · ');
       const captions = wrap(caption, regular, 11, 2);
       const headerExtra = (headings.length - 1) * 29 + (captions.length - 1) * 14;
-      const firstRow = 123 + headerExtra + Math.max(0, fontSize - 16);
-      const rowsPerColumn = Math.max(1, Math.floor((height - firstRow - 64) / rowHeight) + 1);
+      const firstRow = margin + 86 + headerExtra + Math.max(0, fontSize - 16);
+      const rowsPerColumn = Math.max(1, Math.floor((height - firstRow - margin - 27) / rowHeight) + 1);
       const pageCapacity = columns * rowsPerColumn;
       for (let start = 0; start < group.entries.length; start += pageCapacity) {
         pages.push({ captions, headerExtra, firstRow, items: group.entries.slice(start, start + pageCapacity) });
@@ -103,9 +104,9 @@
         shapes.push({ type: 'line', x: margin, x2: width - margin, y: top, color: rule });
       }
       const rows = Math.ceil(items.length / columns);
-      headings.forEach((value, row) => text(value, margin, 59 + row * 29, 25, true));
-      captions.forEach((value, row) => text(value, margin, 82 + (headings.length - 1) * 29 + row * 14, 11, false, muted));
-      line(96 + headerExtra);
+      headings.forEach((value, row) => text(value, margin, margin + 22 + row * 29, 25, true));
+      captions.forEach((value, row) => text(value, margin, margin + 45 + (headings.length - 1) * 29 + row * 14, 11, false, muted));
+      line(margin + 59 + headerExtra);
 
       items.forEach((entry, index) => {
         const word = printable(entry.text);
@@ -117,8 +118,8 @@
       });
 
       const number = `${index + 1} / ${pages.length}`;
-      text('Plec · plec.ortogra.fi', margin, height - 33, 10, false, muted);
-      text(number, width - margin - regular.widthOfTextAtSize(number, 10), height - 33, 10, false, muted);
+      text('Plec · plec.ortogra.fi', margin, height - margin - 3, 10, false, muted);
+      text(number, width - margin - regular.widthOfTextAtSize(number, 10), height - margin - 3, 10, false, muted);
       previews.push(shapes);
     }
     return { bytes: await doc.save(), pages: previews, width, height, fittedCount };

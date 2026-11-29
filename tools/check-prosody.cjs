@@ -1,6 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const P=require('../prosody.js'),T=require('../text-dictations.js'),entry=T.catalogue[0],plan=P.build(entry),draft=require('../content/prosody/ca-ll-001-v1.json');
+const {margin}=require('../ortografi-base/print-defaults.js');
 const lib=require(process.env.PLEC_NODE_MODULES?path.join(process.env.PLEC_NODE_MODULES,'pdf-lib'):'pdf-lib');
 (async()=>{
  assert.equal(plan.status,'approved-for-pilot');assert.equal(plan.voice,'Aoede');assert.equal(plan.wordCount,63);assert.equal(plan.paragraphCount,3);assert.equal(plan.spokenWordsPerVariant,87);
@@ -23,7 +24,7 @@ const lib=require(process.env.PLEC_NODE_MODULES?path.join(process.env.PLEC_NODE_
  assert.equal(doc.getPageCount(),3);assert(doc.getPage(0).getWidth()>doc.getPage(0).getHeight());
  const shapes=result.pages.flat();assert.equal(shapes.filter(s=>s.size===10.5).length,252);assert.equal(shapes.filter(s=>s.value.startsWith('[')).length,40);
  const regular=await doc.embedFont(lib.StandardFonts.Helvetica),bold=await doc.embedFont(lib.StandardFonts.HelveticaBold);
- for(const s of shapes){const width=(s.weight?bold:regular).widthOfTextAtSize(s.value,s.size)*25.4/72;assert(s.x>=11.9&&s.x+width<=285.1);assert(s.y>=10&&s.y<=204.1);}
+ for(const s of shapes){const width=(s.weight?bold:regular).widthOfTextAtSize(s.value,s.size)*25.4/72;assert(s.x>=margin&&s.x+width<=297-margin+.01);assert(s.y>=margin&&s.y<210-margin);}
  fs.mkdirSync('output/pdf',{recursive:true});fs.writeFileSync('output/pdf/escaleta-prosodia-ll01.pdf',result.bytes);
  for(const entry of T.catalogue.filter(e=>e.status==='approved-text')){
   const plan=P.build(entry),source=require('../content/prosody/'+entry.id+'.json'),{createHash}=require('node:crypto'),reviewed={...source};delete reviewed.independentReview;
@@ -34,7 +35,7 @@ const lib=require(process.env.PLEC_NODE_MODULES?path.join(process.env.PLEC_NODE_
   for(const v of plan.variants){assert.equal(v.fragments.map(f=>f.text).join(' '),T.text(entry));assert.deepEqual(v.fragments.flatMap(f=>f.words.map(w=>w.index)),Array.from({length:plan.wordCount},(_,i)=>i+1));assert(v.fragments.every(f=>!f.exception||f.reason.length>10));assert.deepEqual(v.fragments.flatMap(f=>f.cues),plan.cues);}
   if(!entry.audio){assert(plan.variants.every(v=>v.fragments.every(f=>f.words.slice(0,-1).every(w=>!/[.!?]$/u.test(w.text)))));assert.equal(plan.cues.at(-1).text,entry.language==='es'?'Punto final':'Punt final');assert.equal(plan.voiceStatus,'confirmed');}
   const output=await require('../prosody-pdf.js').build(entry,plan,lib),pdf=await lib.PDFDocument.load(output.bytes);assert.equal(pdf.getPageCount(),3);assert(pdf.getSubject().includes(entry.audio?(entry.language==='es'?'pendiente':'pendent'):(entry.language==='es'?'preparación':'preparació')));
-  for(const s of output.pages.flat()){const w=(s.weight?bold:regular).widthOfTextAtSize(s.value,s.size)*25.4/72;assert(s.x>=11.9&&s.x+w<=285.1);assert(s.y>=10&&s.y<=204.1);}
+  for(const s of output.pages.flat()){const w=(s.weight?bold:regular).widthOfTextAtSize(s.value,s.size)*25.4/72;assert(s.x>=margin&&s.x+w<=297-margin+.01);assert(s.y>=margin&&s.y<210-margin);}
   fs.writeFileSync('output/pdf/escaleta-prosodia-'+entry.code.toLowerCase()+'.pdf',output.bytes);
  }
  console.log('Prosody draft: identical canonical text in all four variants, 63 counted/87 locuted words, ten cues, stable word ranges, editorial exceptions, paragraph safety, stale draft rejection and three bounded landscape comparison pages passed. No synthesis.');

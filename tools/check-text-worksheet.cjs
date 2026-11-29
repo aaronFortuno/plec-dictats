@@ -2,6 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{spawnSync}=require('node:child_process');
 const lib=require(process.env.PLEC_NODE_MODULES?path.join(process.env.PLEC_NODE_MODULES,'pdf-lib'):'pdf-lib');
 const T=require('../text-dictations.js'),W=require('../text-worksheet.js'),entry=T.catalogue[0];
+const {margin}=require('../ortografi-base/print-defaults.js');
 (async()=>{
  assert.equal(T.text(entry),entry.phrases.join(' '));assert.equal(T.wordCount(T.text(entry)),63);
  assert.equal(T.find('CA001'),entry);assert.equal(T.find('ca-ll-001-v1','es'),undefined);
@@ -46,8 +47,8 @@ const T=require('../text-dictations.js'),W=require('../text-worksheet.js'),entry
     if(i){const a=blocks[i-1].at(-1).y,b=blocks[i][0].y;assert.equal(b-a,2*rowHeight);assert(!rules.some(s=>s.y>a&&s.y<b),'No ruling across the paragraph break');}
    }
   }else{assert(rules.every((s,i)=>!i||s.y-rules[i-1].y===rowHeight));assert(rules.every(s=>s.paragraph===undefined));}
-  const font=await doc.embedFont(lib.StandardFonts.Helvetica);
-  for(const shape of result.shapes.filter(s=>s.type==='text')){const width=font.widthOfTextAtSize(shape.value,shape.size)*25.4/72,left=shape.align==='right'?shape.x-width:shape.x;assert(shape.y>0&&shape.y<297);assert(left>=9);assert(left+width<=201.1);if(shape.role==='text-dictation-url')assert(left>=writingArea.x+63&&width<=52);}
+  const font=await doc.embedFont(lib.StandardFonts.Helvetica),bold=await doc.embedFont(lib.StandardFonts.HelveticaBold);
+  for(const shape of result.shapes.filter(s=>s.type==='text')){const width=(shape.weight?bold:font).widthOfTextAtSize(shape.value,shape.size)*25.4/72,left=shape.align==='right'?shape.x-width:shape.x;assert(shape.y>=margin&&shape.y<297-margin);assert(left>=margin);assert(left+width<=210-margin+.01);if(shape.role==='text-dictation-url')assert(left>=writingArea.x+63&&width<=52);}
   fs.writeFileSync(`output/pdf/text-ll01-${fold}-${side}.pdf`,result.bytes);
  }
  for(const fold of ['vertical','horizontal']){

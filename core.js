@@ -3,6 +3,7 @@
   const profile = root.PlecLanguage || (typeof module !== 'undefined' ? require('./locales/ca/config.json') : null);
   const QR = root.PlecWorksheetQR || (typeof module !== 'undefined' ? require('./worksheet-qr.js') : null);
   const Brand = root.PlecBrand || (typeof module !== 'undefined' ? require('./brand.js') : null);
+  const printDefaults = root.OrtografiPrintDefaults ?? (typeof module !== 'undefined' ? require('./ortografi-base/print-defaults.js') : null);
   const t = value => root.PlecLanguageTools?.text(value) ?? value;
   const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase(profile.locale);
   function migrateFocusTags(tags, available, retired = []) {
@@ -81,7 +82,7 @@
     }
     for (const key of ['model', 'writing']) {
       const [start, end] = layout[key];
-      const x = Math.max(12, start + 4), right = Math.min(198, end - 4);
+      const x = Math.max(printDefaults.margin, start + 4), right = Math.min(210 - printDefaults.margin, end - 4);
       layout[key + 'Area'] = { x, width: right - x };
     }
     layout.foldStyle = quarter ? 'quarter' : 'thirds';
@@ -105,9 +106,10 @@
       ? [['1. Plega el model', 'cap endins.'], ['2. Torna a plegar', 'cap endins.'], ['3. Inverteix el plec', 'per veure el model.']]
       : [['1. Plega el terç buit', 'cap enrere.'], ['2. Plega el model', 'cap enrere.'], ['3. Obre el model', 'per corregir.']];
     const text = (y, value, size, weight, extra = {}) => shapes.push({ type:'text', x:x+2, y, value:t(value), size, weight, color:'#444444', maxWidth:width-4, role:'fold-guide', ...extra });
-    text(185, 'Com plegar el full', 9, true);
+    const guideTop = 297 - printDefaults.margin - 102;
+    text(guideTop, 'Com plegar el full', 9, true);
     steps.forEach((caption, index) => {
-      const top = 194 + index * 32, step = index + 1;
+      const top = guideTop + 9 + index * 32, step = index + 1;
       caption.forEach((value, i) => text(top+i*4, value, 8, i===0, { foldStep:step }));
       const unit = (width-8)/(quarter?4:3), origin = top+9;
       const project = ([u,z], v=0) => {
@@ -156,12 +158,13 @@
     const { x: modelX, width: modelWidth } = layout.modelArea;
     const { x: writeX, width: writeWidth } = layout.writingArea;
     const brandWidth=Math.min(modelWidth-4,36);
-    const brandShapes=Brand.shapes(modelX+(modelWidth-brandWidth)/2,10,brandWidth);
+    const margin = printDefaults.margin;
+    const brandShapes=Brand.shapes(modelX+(modelWidth-brandWidth)/2,margin,brandWidth);
     shapes.push(...(seedLanguage==='ca'?brandShapes:brandShapes.filter(shape=>shape.part==='mark')));
-    if(seedLanguage!=='ca')text(modelX+modelWidth/2,28,t('Escolta. Escriu. Desplega.'),9,false,'#233a33',{maxWidth:brandWidth,align:'center'});
+    if(seedLanguage!=='ca')text(modelX+modelWidth/2,margin+18,t('Escolta. Escriu. Desplega.'),9,false,'#233a33',{maxWidth:brandWidth,align:'center'});
     const codeLabel=seedLanguage==='ca'?`CA / ${seedCode}`:seedCode;
-    text(writeX, 15, seedCode ? codeLabel : t('plec / dictat'), seedCode ? 9.5 : 8, true, '#234d43', { maxWidth: writeWidth });
-    text(writeX, 25, title || (mode === 'words' ? 'Dictat de paraules' : 'Dictat de pseudoparaules'), 12, true, '#222222', { maxWidth: writeWidth });
+    text(writeX, margin + 5, seedCode ? codeLabel : t('plec / dictat'), seedCode ? 9.5 : 8, true, '#234d43', { maxWidth: writeWidth });
+    text(writeX, Math.max(25, margin + 13), title || (mode === 'words' ? 'Dictat de paraules' : 'Dictat de pseudoparaules'), 12, true, '#222222', { maxWidth: writeWidth });
     const fieldOffset=seedLanguage==='ca'?8:13;
     text(writeX, 34, t('Nom:'), 8); line(writeX + fieldOffset, 35, writeX + writeWidth, 35);
     text(writeX, 42, t('Data:'), 8); line(writeX + fieldOffset, 43, writeX + writeWidth, 43);
@@ -177,10 +180,10 @@
       [layout.modelArea, layout.writingArea].forEach(area => line(area.x, top + (i + 1) * rowH, area.x + area.width, top + (i + 1) * rowH, '#aaaaaa', .18));
     });
     [layout.modelArea, layout.writingArea].forEach(area => line(area.x, top, area.x + area.width, top, '#aaaaaa', .18));
-    layout.folds.forEach(x => line(x, 10, x, 287, '#777777', .25, true));
+    layout.folds.forEach(x => line(x, margin, x, 297 - margin, '#777777', .25, true));
     if (mode === 'pseudo') {
-      text(modelX, 289, t('Model proposat: altres grafies poden'), 6, false, '#555555', { maxWidth: modelWidth });
-      text(modelX, 293, t('representar el mateix so.'), 6, false, '#555555', { maxWidth: modelWidth });
+      text(modelX, 297 - margin - 5, t('Model proposat: altres grafies poden'), 6, false, '#555555', { maxWidth: modelWidth });
+      text(modelX, 297 - margin - 1, t('representar el mateix so.'), 6, false, '#555555', { maxWidth: modelWidth });
     }
     const labels = Array.isArray(focusLabels)
       ? [...new Set(focusLabels.map(l => String(l ?? '').trim()).filter(Boolean))].slice(0, 16)
@@ -193,12 +196,12 @@
       for (let i = 0; i < cuts.length - 1; i++) {
         if (cuts[i + 1] - cuts[i] > pw) { pw = cuts[i + 1] - cuts[i]; px = cuts[i]; }
       }
-      const fx = Math.max(12,px+4), fw = Math.min(198,px+pw-4)-fx;
+      const fx = Math.max(margin,px+4), fw = Math.min(210-margin,px+pw-4)-fx;
       shapes.push(...foldGuide(layout,fx,fw));
       if(seedCode){
         const url=QR.urlFor(seedCode,seedLanguage,variety),split=url.indexOf('?');
-        shapes.push(...QR.shapes(url,fx+(fw-28)/2,10,28));
-        [url.slice(0,split),url.slice(split)].forEach((part,i)=>text(fx+fw/2,41+i*3,part,7,false,'#555555',{align:'center',maxWidth:fw,role:'worksheet-link'}));
+        shapes.push(...QR.shapes(url,fx+(fw-25)/2,margin,25));
+        [url.slice(0,split),url.slice(split)].forEach((part,i)=>text(fx+fw/2,margin+28+i*3,part,7,false,'#555555',{align:'center',maxWidth:fw,role:'worksheet-link'}));
       }
       if(labels.length){
         rect(fx,47,fw,14,'#f2f2f2');shapes[shapes.length-1].role='practice-focus';

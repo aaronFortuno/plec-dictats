@@ -105,7 +105,7 @@ for(const match of html.matchAll(/(?:src|href)="([^\"]+)"/g)){
  const ref=match[1];if(/^(https?:|lightning:|#)/.test(ref))continue;
  assert(fs.existsSync(path.resolve(root,'ca',ref.split('?')[0])),'Local resource '+ref);
 }
-const page={PlecLanguage:profile};
+const page={PlecLanguage:profile,OrtografiPrintDefaults:require('../ortografi-base/print-defaults.js')};
 vm.runInNewContext(fs.readFileSync('core.js','utf8'),{window:page});
 assert(page.PlecCore.validateCustom('atapeït'));
 assert(!page.PlecCore.validateCustom('il..legal'));

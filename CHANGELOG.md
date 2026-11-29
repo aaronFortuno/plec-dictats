@@ -1,5 +1,9 @@
 # Historial
 
+## Pendent de publicar
+
+- Els dictats plegables, les llistes de paraules i les escaletes de prosòdia adopten el marge A4 comú. Es mantenen les guies de plegat, els codis i els ajustos de mida i interlineat compatibles.
+
 ## 1.53 · 28 de novembre de 2026
 
 - Escaletes CA007–CA012 i ES001–ES012 aprovades: producció progressiva de divuit lots amb Aoede i quatre ritmes, dos minuts entre enviaments i un màxim compartit de deu peticions per dia de quota.
