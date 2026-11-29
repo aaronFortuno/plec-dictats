@@ -1,5 +1,5 @@
-import { createThemePreference } from './interface-preferences.js?v=0.15.0';
-import { mountTooltips } from './tooltips.js?v=0.15.0';
+import { createThemePreference } from './interface-preferences.js?v=0.16.0';
+import { mountTooltips } from './tooltips.js?v=0.16.0';
 
 export function mountStudyTheme() {
   mountTooltips();
@@ -19,9 +19,8 @@ export function mountStudyTheme() {
 
 export function mountAudioStudy() {
   mountStudyTheme();
-  const panel = document.querySelector('.audio-study-panel');
-  if (matchMedia('(max-width: 760px)').matches) panel.open = false;
   const form = document.getElementById('audio-settings');
+  if (matchMedia('(max-width: 760px)').matches) form.closest('details').open = false;
   const link = document.getElementById('listening-link');
   const status = document.getElementById('copy-status');
   const copy = document.getElementById('copy-listening');

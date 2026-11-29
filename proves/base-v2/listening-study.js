@@ -1,7 +1,7 @@
-import { mountStudyTheme } from './audio-study.js?v=0.15.0';
-import { getStudyMaterial, studyLink } from './study-materials.js?v=0.15.0';
-import { drawStudyWords, phraseStudyParts, plecStudyLink, plecStudySettings, studyWritingPause } from './plec-study-data.js?v=0.15.0';
-import { mountStudyPlayback, plecStudySteps, sampleAudio, sentitStudySettings, sentitStudySteps } from './study-playback.js?v=0.15.0';
+import { mountStudyTheme } from './audio-study.js?v=0.16.0';
+import { getStudyMaterial, studyLink } from './study-materials.js?v=0.16.0';
+import { drawStudyWords, phraseStudyParts, plecStudyLink, plecStudySettings, studyWritingPause } from './plec-study-data.js?v=0.16.0';
+import { mountStudyPlayback, plecStudySteps, sampleAudio, sentitStudySettings, sentitStudySteps } from './study-playback.js?v=0.16.0';
 
 mountStudyTheme();
 const query = new URLSearchParams(location.search);

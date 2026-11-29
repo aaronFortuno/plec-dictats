@@ -1,4 +1,4 @@
-import { speechRates } from './audio-rate.js?v=0.15.0';
+import { speechRates } from './audio-rate.js?v=0.16.0';
 
 const assets = {
   recording: './sample-recording.wav',

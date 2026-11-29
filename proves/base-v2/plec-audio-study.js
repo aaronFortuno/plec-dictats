@@ -1,8 +1,9 @@
-import { mountAudioRate } from './audio-rate.js?v=0.15.0';
-import { mountAudioStudy } from './audio-study.js?v=0.15.0';
+import { mountAudioRate } from './audio-rate.js?v=0.16.0';
+import { mountAudioStudy } from './audio-study.js?v=0.16.0';
 import { drawStudyWords, phraseSamples, phraseStudyParts, plecStudyLink, plecStudySettings, studyWritingPause, varieties,
-  wordCounts, wordGroups, wordRates, phraseRates } from './plec-study-data.js?v=0.15.0';
-import { mountStudyPlayback, plecStudySteps, sampleAudio } from './study-playback.js?v=0.15.0';
+  wordCounts, wordGroups, wordRates, phraseRates } from './plec-study-data.js?v=0.16.0';
+import { mountStudyPlayback, plecStudySteps, sampleAudio } from './study-playback.js?v=0.16.0';
+import { clampPrintMargin, printFonts, printMarginDefaults, printMarginKeys, setPrintMargin } from './print-controls.js?v=0.16.0';
 
 const study = mountAudioStudy();
 const { form, play, progress } = study;
@@ -14,6 +15,42 @@ const phrase = byId('phrase');
 const list = byId('word-list');
 const query = new URLSearchParams(location.search);
 const initial = plecStudySettings(query);
+const printFormat = byId('print-format');
+const printStyle = document.head.appendChild(document.createElement('style'));
+const printKey = 'plec.base-v2.print-format';
+const numbers = new Intl.NumberFormat(document.documentElement.lang);
+const paper = { font: 'sans', ...printMarginDefaults };
+try {
+  const saved = JSON.parse(localStorage.getItem(printKey)) ?? {};
+  if (Object.hasOwn(printFonts, saved.font)) paper.font = saved.font;
+  for (const key of printMarginKeys) {
+    if (Number.isFinite(saved[key])) paper[key] = clampPrintMargin(saved[key]);
+  }
+} catch { /* Local storage is optional. */ }
+
+function drawPaper() {
+  printFormat.elements.font.value = paper.font;
+  for (const key of printMarginKeys) setPrintMargin(printFormat.elements[key], paper[key], numbers);
+  document.documentElement.style.setProperty('--plec-print-font', printFonts[paper.font]);
+  printStyle.textContent = `@page plec-sheet { size: A4; margin: ${printMarginKeys.map(key => `${paper[key]}mm`).join(' ')}; }`;
+}
+
+function savePaper() {
+  drawPaper();
+  try { localStorage.setItem(printKey, JSON.stringify(paper)); } catch { /* Local storage is optional. */ }
+}
+
+printFormat.addEventListener('input', ({ target }) => {
+  if (target.name === 'font') paper.font = target.value;
+  else if (target.hasAttribute('data-of-print-margin')) paper[target.name] = clampPrintMargin(target.valueAsNumber);
+  else return;
+  savePaper();
+});
+printFormat.querySelector('[data-of-print-margin-reset]').addEventListener('click', () => {
+  Object.assign(paper, printMarginDefaults);
+  savePaper();
+});
+drawPaper();
 let mode = initial.mode;
 let seed = query.has('seed') ? initial.seed : crypto.getRandomValues(new Uint32Array(1))[0];
 const rates = form.querySelector('[data-audio-rate]');
