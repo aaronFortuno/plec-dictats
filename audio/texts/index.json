@@ -13455,5 +13455,746 @@
         ]
       }
     }
+  },
+  "es-text-009-v1": {
+    "voice": "Aoede",
+    "model": "gemini-3.8-flash-tts",
+    "language": "es",
+    "variety": "es-es",
+    "status": "pending-listening",
+    "pronunciationValidated": false,
+    "sourceTextSha256": "f9e435fe2add8c94928d9c27cb9ec76e42a38e914cac36fc18ac69b2f8c80828",
+    "planHash": "5a9388bd1a1e928224dec46c3f2809de15966c7a3d4bceb42ba871b7af63eb65",
+    "requestHash": "a5f26d6c940a29796d3805ff7903e55ba2c626ac68a841a4629fb679ecec8eb2",
+    "rawSha256": "de0f77f4bb9bdd2cdf2d8d657d9bc56d8ee839605b19075f7a0e124e47cc59c4",
+    "seconds": 182.49,
+    "coverage": 0.9819277108433735,
+    "timing": "editorial-word-ranges+local-vosk+quiet-window",
+    "variants": {
+      "r23": {
+        "label": "2–3 palabras",
+        "path": "assets/audio/texts/es/es009-four-v1/r23.mp3",
+        "seconds": 53.085,
+        "sha256": "1b5f7c407cade87cba49fb95c124eba9b41a6cceebb85bfef20a865fb2c3502d",
+        "bytes": 425324,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "Empieza a llover",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 3,
+            "start": 0,
+            "end": 1.635,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "cuando Yolanda",
+            "paragraph": 1,
+            "startWord": 4,
+            "endWord": 5,
+            "start": 1.635,
+            "end": 3.465,
+            "cues": []
+          },
+          {
+            "number": 3,
+            "text": "y Guillermo",
+            "paragraph": 1,
+            "startWord": 6,
+            "endWord": 7,
+            "start": 3.465,
+            "end": 5.07,
+            "cues": []
+          },
+          {
+            "number": 4,
+            "text": "llegan al jardín.",
+            "paragraph": 1,
+            "startWord": 8,
+            "endWord": 10,
+            "start": 5.07,
+            "end": 8.595,
+            "cues": [
+              {
+                "afterWord": 10,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Quieren guardar",
+            "paragraph": 1,
+            "startWord": 11,
+            "endWord": 12,
+            "start": 8.595,
+            "end": 10.30504,
+            "cues": []
+          },
+          {
+            "number": 6,
+            "text": "las sillas",
+            "paragraph": 1,
+            "startWord": 13,
+            "endWord": 14,
+            "start": 10.30504,
+            "end": 12.12,
+            "cues": []
+          },
+          {
+            "number": 7,
+            "text": "en el cobertizo,",
+            "paragraph": 1,
+            "startWord": 15,
+            "endWord": 17,
+            "start": 12.12,
+            "end": 15.165,
+            "cues": [
+              {
+                "afterWord": 17,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "text": "pero la puerta",
+            "paragraph": 1,
+            "startWord": 18,
+            "endWord": 20,
+            "start": 15.165,
+            "end": 16.92,
+            "cues": []
+          },
+          {
+            "number": 9,
+            "text": "está cerrada.",
+            "paragraph": 1,
+            "startWord": 21,
+            "endWord": 22,
+            "start": 16.92,
+            "end": 20.17504,
+            "cues": [
+              {
+                "afterWord": 22,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "text": "Yolanda busca",
+            "paragraph": 2,
+            "startWord": 23,
+            "endWord": 24,
+            "start": 20.17504,
+            "end": 21.93,
+            "cues": []
+          },
+          {
+            "number": 11,
+            "text": "la llave",
+            "paragraph": 2,
+            "startWord": 25,
+            "endWord": 26,
+            "start": 21.93,
+            "end": 23.55,
+            "cues": []
+          },
+          {
+            "number": 12,
+            "text": "en el bolsillo",
+            "paragraph": 2,
+            "startWord": 27,
+            "endWord": 29,
+            "start": 23.55,
+            "end": 25.395,
+            "cues": []
+          },
+          {
+            "number": 13,
+            "text": "de su chaqueta.",
+            "paragraph": 2,
+            "startWord": 30,
+            "endWord": 32,
+            "start": 25.395,
+            "end": 28.95,
+            "cues": [
+              {
+                "afterWord": 32,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "text": "Al encontrarla,",
+            "paragraph": 2,
+            "startWord": 33,
+            "endWord": 34,
+            "start": 28.95,
+            "end": 31.455,
+            "cues": [
+              {
+                "afterWord": 34,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "text": "abre la puerta",
+            "paragraph": 2,
+            "startWord": 35,
+            "endWord": 37,
+            "start": 31.455,
+            "end": 32.895,
+            "cues": []
+          },
+          {
+            "number": 16,
+            "text": "y ayuda a entrar",
+            "paragraph": 2,
+            "startWord": 38,
+            "endWord": 41,
+            "start": 32.895,
+            "end": 34.575,
+            "cues": []
+          },
+          {
+            "number": 17,
+            "text": "a su compañero.",
+            "paragraph": 2,
+            "startWord": 42,
+            "endWord": 44,
+            "start": 34.575,
+            "end": 37.725,
+            "cues": [
+              {
+                "afterWord": 44,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "text": "Dentro hay",
+            "paragraph": 3,
+            "startWord": 45,
+            "endWord": 46,
+            "start": 37.725,
+            "end": 39.765,
+            "cues": []
+          },
+          {
+            "number": 19,
+            "text": "una toalla",
+            "paragraph": 3,
+            "startWord": 47,
+            "endWord": 48,
+            "start": 39.765,
+            "end": 41.745,
+            "cues": []
+          },
+          {
+            "number": 20,
+            "text": "junto a un cepillo amarillo.",
+            "paragraph": 3,
+            "startWord": 49,
+            "endWord": 53,
+            "start": 41.745,
+            "end": 46.08,
+            "cues": [
+              {
+                "afterWord": 53,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "text": "Se secan el pelo",
+            "paragraph": 3,
+            "startWord": 54,
+            "endWord": 57,
+            "start": 46.08,
+            "end": 48.15,
+            "cues": []
+          },
+          {
+            "number": 22,
+            "text": "y esperan",
+            "paragraph": 3,
+            "startWord": 58,
+            "endWord": 59,
+            "start": 48.15,
+            "end": 49.785,
+            "cues": []
+          },
+          {
+            "number": 23,
+            "text": "a que deje de llover.",
+            "paragraph": 3,
+            "startWord": 60,
+            "endWord": 64,
+            "start": 49.785,
+            "end": 53.085,
+            "cues": [
+              {
+                "afterWord": 64,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r45": {
+        "label": "4–5 palabras",
+        "path": "assets/audio/texts/es/es009-four-v1/r45.mp3",
+        "seconds": 50.63838,
+        "sha256": "3dabeef4a09ca5ccdb12f2a218d4a11db91bdc18376d3a9070f41385c95496b2",
+        "bytes": 405740,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "Empieza a llover cuando Yolanda",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 5,
+            "start": 0,
+            "end": 4.38,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "y Guillermo llegan al jardín.",
+            "paragraph": 1,
+            "startWord": 6,
+            "endWord": 10,
+            "start": 4.38,
+            "end": 9.78,
+            "cues": [
+              {
+                "afterWord": 10,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Quieren guardar las sillas",
+            "paragraph": 1,
+            "startWord": 11,
+            "endWord": 14,
+            "start": 9.78,
+            "end": 12.225,
+            "cues": []
+          },
+          {
+            "number": 4,
+            "text": "en el cobertizo,",
+            "paragraph": 1,
+            "startWord": 15,
+            "endWord": 17,
+            "start": 12.225,
+            "end": 14.76,
+            "cues": [
+              {
+                "afterWord": 17,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "pero la puerta está cerrada.",
+            "paragraph": 1,
+            "startWord": 18,
+            "endWord": 22,
+            "start": 14.76,
+            "end": 19.47,
+            "cues": [
+              {
+                "afterWord": 22,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "Yolanda busca la llave",
+            "paragraph": 2,
+            "startWord": 23,
+            "endWord": 26,
+            "start": 19.47,
+            "end": 22.92,
+            "cues": []
+          },
+          {
+            "number": 7,
+            "text": "en el bolsillo de su chaqueta.",
+            "paragraph": 2,
+            "startWord": 27,
+            "endWord": 32,
+            "start": 22.92,
+            "end": 27.78,
+            "cues": [
+              {
+                "afterWord": 32,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "text": "Al encontrarla, abre la puerta",
+            "paragraph": 2,
+            "startWord": 33,
+            "endWord": 37,
+            "start": 27.78,
+            "end": 33.27,
+            "cues": [
+              {
+                "afterWord": 34,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "text": "y ayuda a entrar",
+            "paragraph": 2,
+            "startWord": 38,
+            "endWord": 41,
+            "start": 33.27,
+            "end": 35.445,
+            "cues": []
+          },
+          {
+            "number": 10,
+            "text": "a su compañero.",
+            "paragraph": 2,
+            "startWord": 42,
+            "endWord": 44,
+            "start": 35.445,
+            "end": 38.49,
+            "cues": [
+              {
+                "afterWord": 44,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "text": "Dentro hay una toalla",
+            "paragraph": 3,
+            "startWord": 45,
+            "endWord": 48,
+            "start": 38.49,
+            "end": 40.98,
+            "cues": []
+          },
+          {
+            "number": 12,
+            "text": "junto a un cepillo amarillo.",
+            "paragraph": 3,
+            "startWord": 49,
+            "endWord": 53,
+            "start": 40.98,
+            "end": 44.85,
+            "cues": [
+              {
+                "afterWord": 53,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "text": "Se secan el pelo y esperan",
+            "paragraph": 3,
+            "startWord": 54,
+            "endWord": 59,
+            "start": 44.85,
+            "end": 47.475,
+            "cues": []
+          },
+          {
+            "number": 14,
+            "text": "a que deje de llover.",
+            "paragraph": 3,
+            "startWord": 60,
+            "endWord": 64,
+            "start": 47.475,
+            "end": 50.63838,
+            "cues": [
+              {
+                "afterWord": 64,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r68": {
+        "label": "6–8 palabras",
+        "path": "assets/audio/texts/es/es009-four-v1/r68.mp3",
+        "seconds": 37.45663,
+        "sha256": "5d1184465a0be6c90da07dc36570ce999ac63841a2513f7d8cccd0cb5921b352",
+        "bytes": 300332,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "Empieza a llover cuando Yolanda",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 5,
+            "start": 0,
+            "end": 2.64162,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "y Guillermo llegan al jardín.",
+            "paragraph": 1,
+            "startWord": 6,
+            "endWord": 10,
+            "start": 2.64162,
+            "end": 6.49662,
+            "cues": [
+              {
+                "afterWord": 10,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Quieren guardar las sillas en el cobertizo,",
+            "paragraph": 1,
+            "startWord": 11,
+            "endWord": 17,
+            "start": 6.49662,
+            "end": 10.38162,
+            "cues": [
+              {
+                "afterWord": 17,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "pero la puerta está cerrada.",
+            "paragraph": 1,
+            "startWord": 18,
+            "endWord": 22,
+            "start": 10.38162,
+            "end": 13.80163,
+            "cues": [
+              {
+                "afterWord": 22,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Yolanda busca la llave en el bolsillo de su chaqueta.",
+            "paragraph": 2,
+            "startWord": 23,
+            "endWord": 32,
+            "start": 13.80163,
+            "end": 18.45162,
+            "cues": [
+              {
+                "afterWord": 32,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "Al encontrarla, abre la puerta",
+            "paragraph": 2,
+            "startWord": 33,
+            "endWord": 37,
+            "start": 18.45162,
+            "end": 22.35162,
+            "cues": [
+              {
+                "afterWord": 34,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "text": "y ayuda a entrar a su compañero.",
+            "paragraph": 2,
+            "startWord": 38,
+            "endWord": 44,
+            "start": 22.35162,
+            "end": 25.83167,
+            "cues": [
+              {
+                "afterWord": 44,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "text": "Dentro hay una toalla junto a un cepillo amarillo.",
+            "paragraph": 3,
+            "startWord": 45,
+            "endWord": 53,
+            "start": 25.83167,
+            "end": 30.51167,
+            "cues": [
+              {
+                "afterWord": 53,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "text": "Se secan el pelo y esperan",
+            "paragraph": 3,
+            "startWord": 54,
+            "endWord": 59,
+            "start": 30.51167,
+            "end": 33.66162,
+            "cues": []
+          },
+          {
+            "number": 10,
+            "text": "a que deje de llover.",
+            "paragraph": 3,
+            "startWord": 60,
+            "endWord": 64,
+            "start": 33.66162,
+            "end": 37.45663,
+            "cues": [
+              {
+                "afterWord": 64,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r912": {
+        "label": "9–12 palabras",
+        "path": "assets/audio/texts/es/es009-four-v1/r912.mp3",
+        "seconds": 41.31,
+        "sha256": "d3e6494d3b12fe536daf4975b70d572e02a7485677df755da8d86a2750691eb0",
+        "bytes": 331244,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "Empieza a llover cuando Yolanda y Guillermo llegan al jardín.",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 10,
+            "start": 0,
+            "end": 5.47504,
+            "cues": [
+              {
+                "afterWord": 10,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "text": "Quieren guardar las sillas en el cobertizo, pero la puerta está cerrada.",
+            "paragraph": 1,
+            "startWord": 11,
+            "endWord": 22,
+            "start": 5.47504,
+            "end": 12.48,
+            "cues": [
+              {
+                "afterWord": 17,
+                "text": "Coma"
+              },
+              {
+                "afterWord": 22,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Yolanda busca la llave en el bolsillo de su chaqueta.",
+            "paragraph": 2,
+            "startWord": 23,
+            "endWord": 32,
+            "start": 12.48,
+            "end": 16.56,
+            "cues": [
+              {
+                "afterWord": 32,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "Al encontrarla, abre la puerta y ayuda a entrar a su compañero.",
+            "paragraph": 2,
+            "startWord": 33,
+            "endWord": 44,
+            "start": 16.56,
+            "end": 24.94504,
+            "cues": [
+              {
+                "afterWord": 34,
+                "text": "Coma"
+              },
+              {
+                "afterWord": 44,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Dentro hay una toalla junto a un cepillo amarillo.",
+            "paragraph": 3,
+            "startWord": 45,
+            "endWord": 53,
+            "start": 24.94504,
+            "end": 34.57504,
+            "cues": [
+              {
+                "afterWord": 53,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "Se secan el pelo y esperan a que deje de llover.",
+            "paragraph": 3,
+            "startWord": 54,
+            "endWord": 64,
+            "start": 34.57504,
+            "end": 41.31,
+            "cues": [
+              {
+                "afterWord": 64,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 }

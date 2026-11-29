@@ -1,0 +1,558 @@
+{
+  "id": "es009-four-rhythms-v1",
+  "requestHash": "a5f26d6c940a29796d3805ff7903e55ba2c626ac68a841a4629fb679ecec8eb2",
+  "planHash": "5a9388bd1a1e928224dec46c3f2809de15966c7a3d4bceb42ba871b7af63eb65",
+  "voice": "Aoede",
+  "newSynthesisRequests": 1,
+  "actualSeconds": 182.49,
+  "estimate": {
+    "renditions": 4,
+    "spokenWords": 332,
+    "cueCount": 32,
+    "plannedPauseSeconds": 90.4,
+    "nominalSeconds": 244,
+    "conservativeSeconds": 361,
+    "maximumSeconds": 390,
+    "withinDurationBudget": true,
+    "remainingSeconds": 29,
+    "nominalWpm": 130,
+    "conservativeWpm": 95,
+    "safetyFactor": 1.2,
+    "estimatedInputTokens": 6427
+  },
+  "coverage": 0.9819277108433735,
+  "expectedSpokenWords": 332,
+  "recognizedSpokenWords": 333,
+  "unmatchedWords": [
+    {
+      "token": 60,
+      "word": "hay"
+    },
+    {
+      "token": 72,
+      "word": "secan"
+    },
+    {
+      "token": 155,
+      "word": "secan"
+    },
+    {
+      "token": 173,
+      "word": "Guillermo"
+    },
+    {
+      "token": 300,
+      "word": "a"
+    },
+    {
+      "token": 321,
+      "word": "secan"
+    }
+  ],
+  "asrNote": "Local timing assistance with explicit merged ASR spellings (com a, apart, de mar, i lusió, com panys). Unmatched words require listening; this is not a pronunciation certificate.",
+  "rawSha256": "de0f77f4bb9bdd2cdf2d8d657d9bc56d8ee839605b19075f7a0e124e47cc59c4",
+  "usage": {
+    "total_tokens": 5040,
+    "total_input_tokens": 477,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 477
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 4563,
+    "output_tokens_by_modality": [
+      {
+        "modality": "audio",
+        "tokens": 4563
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 477
+  },
+  "recovery": {
+    "seconds": 182.49,
+    "allPcmSamplesPreserved": true,
+    "voiceRetimed": false,
+    "metadataBytesRemoved": 393556
+  },
+  "cuts": [
+    {
+      "variant": "r23",
+      "fragment": 1,
+      "afterToken": 3,
+      "left": 1.2,
+      "right": 2.07,
+      "time": 1.635,
+      "rms": 0.00015100934173266483
+    },
+    {
+      "variant": "r23",
+      "fragment": 2,
+      "afterToken": 5,
+      "left": 3.06,
+      "right": 3.87,
+      "time": 3.465,
+      "rms": 0.000223703076292374
+    },
+    {
+      "variant": "r23",
+      "fragment": 3,
+      "afterToken": 7,
+      "left": 4.62,
+      "right": 5.52,
+      "time": 5.07,
+      "rms": 0.00010235906879424087
+    },
+    {
+      "variant": "r23",
+      "fragment": 4,
+      "afterToken": 13,
+      "left": 8.19,
+      "right": 9,
+      "time": 8.595,
+      "rms": 0.0001790389869973758
+    },
+    {
+      "variant": "r23",
+      "fragment": 5,
+      "afterToken": 15,
+      "left": 9.81,
+      "right": 10.8,
+      "time": 10.305041666666666,
+      "rms": 0.00028251432644123823
+    },
+    {
+      "variant": "r23",
+      "fragment": 6,
+      "afterToken": 17,
+      "left": 11.52,
+      "right": 12.72,
+      "time": 12.12,
+      "rms": 0.0003367234810543262
+    },
+    {
+      "variant": "r23",
+      "fragment": 7,
+      "afterToken": 21,
+      "left": 14.76,
+      "right": 15.57,
+      "time": 15.165,
+      "rms": 0.00030413130996697344
+    },
+    {
+      "variant": "r23",
+      "fragment": 8,
+      "afterToken": 24,
+      "left": 16.41,
+      "right": 17.43,
+      "time": 16.92,
+      "rms": 0.00018180811416819206
+    },
+    {
+      "variant": "r23",
+      "fragment": 9,
+      "afterToken": 29,
+      "left": 19.8,
+      "right": 20.55,
+      "time": 20.175041666666665,
+      "rms": 0.0003035406174796506
+    },
+    {
+      "variant": "r23",
+      "fragment": 10,
+      "afterToken": 31,
+      "left": 21.45,
+      "right": 22.41,
+      "time": 21.93,
+      "rms": 0.0004229993018819712
+    },
+    {
+      "variant": "r23",
+      "fragment": 11,
+      "afterToken": 33,
+      "left": 23.1,
+      "right": 24,
+      "time": 23.55,
+      "rms": 0.0004752547392222987
+    },
+    {
+      "variant": "r23",
+      "fragment": 12,
+      "afterToken": 36,
+      "left": 24.93,
+      "right": 25.86,
+      "time": 25.395,
+      "rms": 0.00033290747420152935
+    },
+    {
+      "variant": "r23",
+      "fragment": 13,
+      "afterToken": 42,
+      "left": 28.56,
+      "right": 29.34,
+      "time": 28.95,
+      "rms": 0.0001052653712412606
+    },
+    {
+      "variant": "r23",
+      "fragment": 14,
+      "afterToken": 45,
+      "left": 31.17,
+      "right": 31.74,
+      "time": 31.455,
+      "rms": 0.0003610727335509901
+    },
+    {
+      "variant": "r23",
+      "fragment": 15,
+      "afterToken": 48,
+      "left": 32.55,
+      "right": 33.24,
+      "time": 32.895,
+      "rms": 0.00018319551584943756
+    },
+    {
+      "variant": "r23",
+      "fragment": 16,
+      "afterToken": 52,
+      "left": 34.26,
+      "right": 34.89,
+      "time": 34.575,
+      "rms": 0.00037423975360623797
+    },
+    {
+      "variant": "r23",
+      "fragment": 17,
+      "afterToken": 58,
+      "left": 37.2,
+      "right": 38.25,
+      "time": 37.725,
+      "rms": 0.0002293898983516374
+    },
+    {
+      "variant": "r23",
+      "fragment": 18,
+      "afterToken": 60,
+      "left": 39.12,
+      "right": 40.41,
+      "time": 39.765,
+      "rms": 0.00006691867735998243,
+      "asrBoundaryUncertain": true
+    },
+    {
+      "variant": "r23",
+      "fragment": 19,
+      "afterToken": 62,
+      "left": 41.34,
+      "right": 42.15,
+      "time": 41.745,
+      "rms": 0.00010498852661908798
+    },
+    {
+      "variant": "r23",
+      "fragment": 20,
+      "afterToken": 70,
+      "left": 45.54,
+      "right": 46.622219,
+      "time": 46.08,
+      "rms": 0.00041567249206019957
+    },
+    {
+      "variant": "r23",
+      "fragment": 21,
+      "afterToken": 74,
+      "left": 47.73,
+      "right": 48.57,
+      "time": 48.15,
+      "rms": 0.0001638692595783184
+    },
+    {
+      "variant": "r23",
+      "fragment": 22,
+      "afterToken": 76,
+      "left": 49.35,
+      "right": 50.22,
+      "time": 49.785,
+      "rms": 0.00014776885282090203
+    },
+    {
+      "variant": "r23",
+      "fragment": 23,
+      "afterToken": 83,
+      "left": 52.86,
+      "right": 53.31,
+      "time": 53.085,
+      "rms": 0.0015166467484675596
+    },
+    {
+      "variant": "r45",
+      "fragment": 1,
+      "afterToken": 88,
+      "left": 57,
+      "right": 57.93,
+      "time": 57.465,
+      "rms": 0.00010821017105811199
+    },
+    {
+      "variant": "r45",
+      "fragment": 2,
+      "afterToken": 96,
+      "left": 62.52,
+      "right": 63.21,
+      "time": 62.865,
+      "rms": 0.00015767210271998636
+    },
+    {
+      "variant": "r45",
+      "fragment": 3,
+      "afterToken": 100,
+      "left": 64.86,
+      "right": 65.76,
+      "time": 65.31,
+      "rms": 0.00016265706913790964
+    },
+    {
+      "variant": "r45",
+      "fragment": 4,
+      "afterToken": 104,
+      "left": 67.68,
+      "right": 68.01,
+      "time": 67.845,
+      "rms": 0.0034499955602213606
+    },
+    {
+      "variant": "r45",
+      "fragment": 5,
+      "afterToken": 112,
+      "left": 71.73,
+      "right": 73.38,
+      "time": 72.555,
+      "rms": 0.005903344613133833
+    },
+    {
+      "variant": "r45",
+      "fragment": 6,
+      "afterToken": 116,
+      "left": 75.24,
+      "right": 76.77,
+      "time": 76.005,
+      "rms": 0.0003972587954016331
+    },
+    {
+      "variant": "r45",
+      "fragment": 7,
+      "afterToken": 125,
+      "left": 80.31,
+      "right": 81.42,
+      "time": 80.865,
+      "rms": 0.0002797467780740167
+    },
+    {
+      "variant": "r45",
+      "fragment": 8,
+      "afterToken": 131,
+      "left": 85.68,
+      "right": 87.03,
+      "time": 86.355,
+      "rms": 0.0002954490625491973
+    },
+    {
+      "variant": "r45",
+      "fragment": 9,
+      "afterToken": 135,
+      "left": 88.35,
+      "right": 88.71,
+      "time": 88.53,
+      "rms": 0.0005426175001361051
+    },
+    {
+      "variant": "r45",
+      "fragment": 10,
+      "afterToken": 141,
+      "left": 91.29,
+      "right": 91.86,
+      "time": 91.575,
+      "rms": 0.00039380290846613544
+    },
+    {
+      "variant": "r45",
+      "fragment": 11,
+      "afterToken": 145,
+      "left": 93.78,
+      "right": 94.35,
+      "time": 94.065,
+      "rms": 0.0001777119482653984
+    },
+    {
+      "variant": "r45",
+      "fragment": 12,
+      "afterToken": 153,
+      "left": 97.71,
+      "right": 98.16,
+      "time": 97.935,
+      "rms": 0.00029200421609417663
+    },
+    {
+      "variant": "r45",
+      "fragment": 13,
+      "afterToken": 159,
+      "left": 100.23,
+      "right": 100.89,
+      "time": 100.56,
+      "rms": 0.00023753447324291214
+    },
+    {
+      "variant": "r45",
+      "fragment": 14,
+      "afterToken": 166,
+      "left": 103.468352,
+      "right": 103.98,
+      "time": 103.723375,
+      "rms": 0.0004760094133920616
+    },
+    {
+      "variant": "r68",
+      "fragment": 1,
+      "afterToken": 171,
+      "left": 105.96,
+      "right": 106.77,
+      "time": 106.365,
+      "rms": 0.0006324671432806061
+    },
+    {
+      "variant": "r68",
+      "fragment": 2,
+      "afterToken": 179,
+      "left": 109.86,
+      "right": 110.58,
+      "time": 110.22,
+      "rms": 0.00027861395620858647
+    },
+    {
+      "variant": "r68",
+      "fragment": 3,
+      "afterToken": 187,
+      "left": 113.76,
+      "right": 114.45,
+      "time": 114.105,
+      "rms": 0.0003389403779932144
+    },
+    {
+      "variant": "r68",
+      "fragment": 4,
+      "afterToken": 195,
+      "left": 117.21,
+      "right": 117.84,
+      "time": 117.525,
+      "rms": 0.0004405603764706457
+    },
+    {
+      "variant": "r68",
+      "fragment": 5,
+      "afterToken": 208,
+      "left": 121.86,
+      "right": 122.49,
+      "time": 122.175,
+      "rms": 0.0003129819045109067
+    },
+    {
+      "variant": "r68",
+      "fragment": 6,
+      "afterToken": 214,
+      "left": 125.73,
+      "right": 126.42,
+      "time": 126.075,
+      "rms": 0.0003149255359209433
+    },
+    {
+      "variant": "r68",
+      "fragment": 7,
+      "afterToken": 224,
+      "left": 129.21,
+      "right": 129.9,
+      "time": 129.55504166666665,
+      "rms": 0.00012593509178761926
+    },
+    {
+      "variant": "r68",
+      "fragment": 8,
+      "afterToken": 236,
+      "left": 133.74,
+      "right": 134.73,
+      "time": 134.23504166666666,
+      "rms": 0.0012491697854984096
+    },
+    {
+      "variant": "r68",
+      "fragment": 9,
+      "afterToken": 242,
+      "left": 136.89,
+      "right": 137.88,
+      "time": 137.385,
+      "rms": 0.0003362593070530156
+    },
+    {
+      "variant": "r68",
+      "fragment": 10,
+      "afterToken": 249,
+      "left": 140.79,
+      "right": 141.57,
+      "time": 141.18,
+      "rms": 0.0005605018001691821
+    },
+    {
+      "variant": "r912",
+      "fragment": 1,
+      "afterToken": 262,
+      "left": 146.43,
+      "right": 146.88,
+      "time": 146.65504166666668,
+      "rms": 0.0006354481133642451
+    },
+    {
+      "variant": "r912",
+      "fragment": 2,
+      "afterToken": 278,
+      "left": 153.45,
+      "right": 153.87,
+      "time": 153.66,
+      "rms": 0.000285108748490216
+    },
+    {
+      "variant": "r912",
+      "fragment": 3,
+      "afterToken": 291,
+      "left": 157.35,
+      "right": 158.13,
+      "time": 157.74,
+      "rms": 0.0004637182565494471
+    },
+    {
+      "variant": "r912",
+      "fragment": 4,
+      "afterToken": 307,
+      "left": 164.28,
+      "right": 167.97,
+      "time": 166.12504166666668,
+      "rms": 0.0003247052147224114
+    },
+    {
+      "variant": "r912",
+      "fragment": 5,
+      "afterToken": 319,
+      "left": 175.02,
+      "right": 176.49,
+      "time": 175.75504166666667,
+      "rms": 0.0002431411949445862
+    }
+  ],
+  "pronunciationValidated": false,
+  "recognizer": {
+    "language": "es",
+    "model": "vosk-model-small-es-0.42",
+    "modelSha256": "7e62ed4ff73735b092c363257eb122a4cb0fd37768337d0fdfb3c1d0c9dbbaee"
+  }
+}
