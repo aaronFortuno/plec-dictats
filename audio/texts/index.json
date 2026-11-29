@@ -12704,5 +12704,756 @@
         ]
       }
     }
+  },
+  "es-text-008-v1": {
+    "voice": "Aoede",
+    "model": "gemini-3.8-flash-tts",
+    "language": "es",
+    "variety": "es-es",
+    "status": "pending-listening",
+    "pronunciationValidated": false,
+    "sourceTextSha256": "d753ddea5347115a9b03bb472bdb6025e6fc981bbf15a45b259bd5028fef5dfc",
+    "planHash": "7d81132e2f7e5927fd863e7a7cef264e16f0a8aa026313a711e0a1e202176e5b",
+    "requestHash": "cee93677b88a3a84a8d9a94afd27f4a18d0b7124fb73466125efc8ad7d56b3bf",
+    "rawSha256": "aa55d2b3ff9c0ed5bd60306a841072a5dc05cc6280acaefaf87d0afb0107117c",
+    "seconds": 191.25,
+    "coverage": 0.9970238095238095,
+    "timing": "editorial-word-ranges+local-vosk+quiet-window",
+    "variants": {
+      "r23": {
+        "label": "2–3 palabras",
+        "path": "assets/audio/texts/es/es008-four-v1/r23.mp3",
+        "seconds": 68.385,
+        "sha256": "dba6b2839aca6cc21467896ea7d6e47bdf294896030ff6ed5100a4ba4d15f759",
+        "bytes": 547820,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "Guillermo prepara",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 2,
+            "start": 0,
+            "end": 1.89,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "una guía",
+            "paragraph": 1,
+            "startWord": 3,
+            "endWord": 4,
+            "start": 1.89,
+            "end": 3.915,
+            "cues": []
+          },
+          {
+            "number": 3,
+            "text": "de animales",
+            "paragraph": 1,
+            "startWord": 5,
+            "endWord": 6,
+            "start": 3.915,
+            "end": 5.61,
+            "cues": []
+          },
+          {
+            "number": 4,
+            "text": "con fotos",
+            "paragraph": 1,
+            "startWord": 7,
+            "endWord": 8,
+            "start": 5.61,
+            "end": 7.215,
+            "cues": []
+          },
+          {
+            "number": 5,
+            "text": "de una revista.",
+            "paragraph": 1,
+            "startWord": 9,
+            "endWord": 11,
+            "start": 7.215,
+            "end": 11.385,
+            "cues": [
+              {
+                "afterWord": 11,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "Elige un águila,",
+            "paragraph": 1,
+            "startWord": 12,
+            "endWord": 14,
+            "start": 11.385,
+            "end": 15.39,
+            "cues": [
+              {
+                "afterWord": 14,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "text": "una gaviota",
+            "paragraph": 1,
+            "startWord": 15,
+            "endWord": 16,
+            "start": 15.39,
+            "end": 17.49,
+            "cues": []
+          },
+          {
+            "number": 8,
+            "text": "y una cigüeña",
+            "paragraph": 1,
+            "startWord": 17,
+            "endWord": 19,
+            "start": 17.49,
+            "end": 19.41004,
+            "cues": []
+          },
+          {
+            "number": 9,
+            "text": "para la primera hoja.",
+            "paragraph": 1,
+            "startWord": 20,
+            "endWord": 23,
+            "start": 19.41004,
+            "end": 22.95,
+            "cues": [
+              {
+                "afterWord": 23,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "text": "Después, busca",
+            "paragraph": 2,
+            "startWord": 24,
+            "endWord": 25,
+            "start": 22.95,
+            "end": 26.70087,
+            "cues": [
+              {
+                "afterWord": 24,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "text": "un pingüino",
+            "paragraph": 2,
+            "startWord": 26,
+            "endWord": 27,
+            "start": 26.70087,
+            "end": 28.335,
+            "cues": []
+          },
+          {
+            "number": 12,
+            "text": "que nada",
+            "paragraph": 2,
+            "startWord": 28,
+            "endWord": 29,
+            "start": 28.335,
+            "end": 30.36,
+            "cues": []
+          },
+          {
+            "number": 13,
+            "text": "en el agua",
+            "paragraph": 2,
+            "startWord": 30,
+            "endWord": 32,
+            "start": 30.36,
+            "end": 32.13,
+            "cues": []
+          },
+          {
+            "number": 14,
+            "text": "y lo pega",
+            "paragraph": 2,
+            "startWord": 33,
+            "endWord": 35,
+            "start": 32.13,
+            "end": 34.02,
+            "cues": []
+          },
+          {
+            "number": 15,
+            "text": "en otra página.",
+            "paragraph": 2,
+            "startWord": 36,
+            "endWord": 38,
+            "start": 34.02,
+            "end": 37.455,
+            "cues": [
+              {
+                "afterWord": 38,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "text": "Escribe el nombre",
+            "paragraph": 2,
+            "startWord": 39,
+            "endWord": 41,
+            "start": 37.455,
+            "end": 40.365,
+            "cues": []
+          },
+          {
+            "number": 17,
+            "text": "de cada animal",
+            "paragraph": 2,
+            "startWord": 42,
+            "endWord": 44,
+            "start": 40.365,
+            "end": 43.83,
+            "cues": []
+          },
+          {
+            "number": 18,
+            "text": "bajo su foto.",
+            "paragraph": 2,
+            "startWord": 45,
+            "endWord": 47,
+            "start": 43.83,
+            "end": 47.30721,
+            "cues": [
+              {
+                "afterWord": 47,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 19,
+            "text": "Su amiga",
+            "paragraph": 3,
+            "startWord": 48,
+            "endWord": 49,
+            "start": 47.30721,
+            "end": 48.975,
+            "cues": []
+          },
+          {
+            "number": 20,
+            "text": "sigue la lista",
+            "paragraph": 3,
+            "startWord": 50,
+            "endWord": 52,
+            "start": 48.975,
+            "end": 51.435,
+            "cues": []
+          },
+          {
+            "number": 21,
+            "text": "y comprueba los nombres.",
+            "paragraph": 3,
+            "startWord": 53,
+            "endWord": 56,
+            "start": 51.435,
+            "end": 55.29,
+            "cues": [
+              {
+                "afterWord": 56,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "text": "Juntos guardan",
+            "paragraph": 3,
+            "startWord": 57,
+            "endWord": 58,
+            "start": 55.29,
+            "end": 58.545,
+            "cues": []
+          },
+          {
+            "number": 23,
+            "text": "la guía",
+            "paragraph": 3,
+            "startWord": 59,
+            "endWord": 60,
+            "start": 58.545,
+            "end": 60.33,
+            "cues": []
+          },
+          {
+            "number": 24,
+            "text": "en la biblioteca",
+            "paragraph": 3,
+            "startWord": 61,
+            "endWord": 63,
+            "start": 60.33,
+            "end": 63.465,
+            "cues": []
+          },
+          {
+            "number": 25,
+            "text": "del aula.",
+            "paragraph": 3,
+            "startWord": 64,
+            "endWord": 65,
+            "start": 63.465,
+            "end": 68.385,
+            "cues": [
+              {
+                "afterWord": 65,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r45": {
+        "label": "4–5 palabras",
+        "path": "assets/audio/texts/es/es008-four-v1/r45.mp3",
+        "seconds": 45.42,
+        "sha256": "9ddfb377d7760c05e993fe229a4aa9591b60c6c97c56ae0a2f5f3caceec3b978",
+        "bytes": 364076,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "Guillermo prepara una guía de animales",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 6,
+            "start": 0,
+            "end": 3.315,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "con fotos de una revista.",
+            "paragraph": 1,
+            "startWord": 7,
+            "endWord": 11,
+            "start": 3.315,
+            "end": 7.905,
+            "cues": [
+              {
+                "afterWord": 11,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Elige un águila,",
+            "paragraph": 1,
+            "startWord": 12,
+            "endWord": 14,
+            "start": 7.905,
+            "end": 11.31,
+            "cues": [
+              {
+                "afterWord": 14,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "una gaviota y una cigüeña",
+            "paragraph": 1,
+            "startWord": 15,
+            "endWord": 19,
+            "start": 11.31,
+            "end": 14.07,
+            "cues": []
+          },
+          {
+            "number": 5,
+            "text": "para la primera hoja.",
+            "paragraph": 1,
+            "startWord": 20,
+            "endWord": 23,
+            "start": 14.07,
+            "end": 17.565,
+            "cues": [
+              {
+                "afterWord": 23,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "Después, busca un pingüino",
+            "paragraph": 2,
+            "startWord": 24,
+            "endWord": 27,
+            "start": 17.565,
+            "end": 22.11,
+            "cues": [
+              {
+                "afterWord": 24,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "text": "que nada en el agua",
+            "paragraph": 2,
+            "startWord": 28,
+            "endWord": 32,
+            "start": 22.11,
+            "end": 23.985,
+            "cues": []
+          },
+          {
+            "number": 8,
+            "text": "y lo pega en otra página.",
+            "paragraph": 2,
+            "startWord": 33,
+            "endWord": 38,
+            "start": 23.985,
+            "end": 28.26,
+            "cues": [
+              {
+                "afterWord": 38,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "text": "Escribe el nombre",
+            "paragraph": 2,
+            "startWord": 39,
+            "endWord": 41,
+            "start": 28.26,
+            "end": 30.285,
+            "cues": []
+          },
+          {
+            "number": 10,
+            "text": "de cada animal bajo su foto.",
+            "paragraph": 2,
+            "startWord": 42,
+            "endWord": 47,
+            "start": 30.285,
+            "end": 34.08,
+            "cues": [
+              {
+                "afterWord": 47,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "text": "Su amiga sigue la lista",
+            "paragraph": 3,
+            "startWord": 48,
+            "endWord": 52,
+            "start": 34.08,
+            "end": 36.12,
+            "cues": []
+          },
+          {
+            "number": 12,
+            "text": "y comprueba los nombres.",
+            "paragraph": 3,
+            "startWord": 53,
+            "endWord": 56,
+            "start": 36.12,
+            "end": 39.165,
+            "cues": [
+              {
+                "afterWord": 56,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "text": "Juntos guardan la guía",
+            "paragraph": 3,
+            "startWord": 57,
+            "endWord": 60,
+            "start": 39.165,
+            "end": 41.325,
+            "cues": []
+          },
+          {
+            "number": 14,
+            "text": "en la biblioteca del aula.",
+            "paragraph": 3,
+            "startWord": 61,
+            "endWord": 65,
+            "start": 41.325,
+            "end": 45.42,
+            "cues": [
+              {
+                "afterWord": 65,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r68": {
+        "label": "6–8 palabras",
+        "path": "assets/audio/texts/es/es008-four-v1/r68.mp3",
+        "seconds": 40.90504,
+        "sha256": "f76b40285e1c00d900abf7d667be6f8375d6aa93e86830f44b4730eb8ac1a990",
+        "bytes": 327980,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "Guillermo prepara una guía de animales",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 6,
+            "start": 0,
+            "end": 2.85,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "con fotos de una revista.",
+            "paragraph": 1,
+            "startWord": 7,
+            "endWord": 11,
+            "start": 2.85,
+            "end": 6.54,
+            "cues": [
+              {
+                "afterWord": 11,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Elige un águila, una gaviota",
+            "paragraph": 1,
+            "startWord": 12,
+            "endWord": 16,
+            "start": 6.54,
+            "end": 11.565,
+            "cues": [
+              {
+                "afterWord": 14,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "y una cigüeña para la primera hoja.",
+            "paragraph": 1,
+            "startWord": 17,
+            "endWord": 23,
+            "start": 11.565,
+            "end": 16.095,
+            "cues": [
+              {
+                "afterWord": 23,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Después, busca un pingüino que nada",
+            "paragraph": 2,
+            "startWord": 24,
+            "endWord": 29,
+            "start": 16.095,
+            "end": 20.85004,
+            "cues": [
+              {
+                "afterWord": 24,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "en el agua y lo pega en otra página.",
+            "paragraph": 2,
+            "startWord": 30,
+            "endWord": 38,
+            "start": 20.85004,
+            "end": 25.14,
+            "cues": [
+              {
+                "afterWord": 38,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "text": "Escribe el nombre de cada animal bajo su foto.",
+            "paragraph": 2,
+            "startWord": 39,
+            "endWord": 47,
+            "start": 25.14,
+            "end": 30.555,
+            "cues": [
+              {
+                "afterWord": 47,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "text": "Su amiga sigue la lista y comprueba los nombres.",
+            "paragraph": 3,
+            "startWord": 48,
+            "endWord": 56,
+            "start": 30.555,
+            "end": 36.06004,
+            "cues": [
+              {
+                "afterWord": 56,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "text": "Juntos guardan la guía en la biblioteca del aula.",
+            "paragraph": 3,
+            "startWord": 57,
+            "endWord": 65,
+            "start": 36.06004,
+            "end": 40.90504,
+            "cues": [
+              {
+                "afterWord": 65,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r912": {
+        "label": "9–12 palabras",
+        "path": "assets/audio/texts/es/es008-four-v1/r912.mp3",
+        "seconds": 36.53996,
+        "sha256": "feaf4f2fe8c97d6f0c64ec30725e6d89ebfda03b4d3dd63079a99a9d460455de",
+        "bytes": 293036,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "Guillermo prepara una guía de animales con fotos de una revista.",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 11,
+            "start": 0,
+            "end": 6.315,
+            "cues": [
+              {
+                "afterWord": 11,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "text": "Elige un águila, una gaviota y una cigüeña para la primera hoja.",
+            "paragraph": 1,
+            "startWord": 12,
+            "endWord": 23,
+            "start": 6.315,
+            "end": 15.08996,
+            "cues": [
+              {
+                "afterWord": 14,
+                "text": "Coma"
+              },
+              {
+                "afterWord": 23,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Después, busca un pingüino que nada en el agua y lo pega en otra página.",
+            "paragraph": 2,
+            "startWord": 24,
+            "endWord": 38,
+            "start": 15.08996,
+            "end": 22.73996,
+            "cues": [
+              {
+                "afterWord": 24,
+                "text": "Coma"
+              },
+              {
+                "afterWord": 38,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "Escribe el nombre de cada animal bajo su foto.",
+            "paragraph": 2,
+            "startWord": 39,
+            "endWord": 47,
+            "start": 22.73996,
+            "end": 27.13317,
+            "cues": [
+              {
+                "afterWord": 47,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Su amiga sigue la lista y comprueba los nombres.",
+            "paragraph": 3,
+            "startWord": 48,
+            "endWord": 56,
+            "start": 27.13317,
+            "end": 31.995,
+            "cues": [
+              {
+                "afterWord": 56,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "Juntos guardan la guía en la biblioteca del aula.",
+            "paragraph": 3,
+            "startWord": 57,
+            "endWord": 65,
+            "start": 31.995,
+            "end": 36.53996,
+            "cues": [
+              {
+                "afterWord": 65,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 }

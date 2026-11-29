@@ -1,0 +1,568 @@
+{
+  "id": "es008-four-rhythms-v1",
+  "requestHash": "cee93677b88a3a84a8d9a94afd27f4a18d0b7124fb73466125efc8ad7d56b3bf",
+  "planHash": "7d81132e2f7e5927fd863e7a7cef264e16f0a8aa026313a711e0a1e202176e5b",
+  "voice": "Aoede",
+  "newSynthesisRequests": 1,
+  "actualSeconds": 191.25,
+  "estimate": {
+    "renditions": 4,
+    "spokenWords": 336,
+    "cueCount": 32,
+    "plannedPauseSeconds": 91.4,
+    "nominalSeconds": 247,
+    "conservativeSeconds": 365,
+    "maximumSeconds": 390,
+    "withinDurationBudget": true,
+    "remainingSeconds": 25,
+    "nominalWpm": 130,
+    "conservativeWpm": 95,
+    "safetyFactor": 1.2,
+    "estimatedInputTokens": 6563
+  },
+  "coverage": 0.9970238095238095,
+  "expectedSpokenWords": 336,
+  "recognizedSpokenWords": 339,
+  "unmatchedWords": [
+    {
+      "token": 184,
+      "word": "un"
+    }
+  ],
+  "asrNote": "Local timing assistance with explicit merged ASR spellings (com a, apart, de mar, i lusió, com panys). Unmatched words require listening; this is not a pronunciation certificate.",
+  "rawSha256": "aa55d2b3ff9c0ed5bd60306a841072a5dc05cc6280acaefaf87d0afb0107117c",
+  "usage": {
+    "total_tokens": 5276,
+    "total_input_tokens": 494,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 494
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 4782,
+    "output_tokens_by_modality": [
+      {
+        "modality": "audio",
+        "tokens": 4782
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 494
+  },
+  "recovery": {
+    "seconds": 191.25,
+    "allPcmSamplesPreserved": true,
+    "voiceRetimed": false,
+    "metadataBytesRemoved": 200606
+  },
+  "cuts": [
+    {
+      "variant": "r23",
+      "fragment": 1,
+      "afterToken": 2,
+      "left": 1.26,
+      "right": 2.52,
+      "time": 1.89,
+      "rms": 0.0007080952272493047
+    },
+    {
+      "variant": "r23",
+      "fragment": 2,
+      "afterToken": 4,
+      "left": 3.3,
+      "right": 4.53,
+      "time": 3.915,
+      "rms": 0.0005844717102765485
+    },
+    {
+      "variant": "r23",
+      "fragment": 3,
+      "afterToken": 6,
+      "left": 5.34,
+      "right": 5.88,
+      "time": 5.61,
+      "rms": 0.0018967171967083116
+    },
+    {
+      "variant": "r23",
+      "fragment": 4,
+      "afterToken": 8,
+      "left": 6.66,
+      "right": 7.77,
+      "time": 7.215,
+      "rms": 0.00033826421561898985
+    },
+    {
+      "variant": "r23",
+      "fragment": 5,
+      "afterToken": 14,
+      "left": 10.62,
+      "right": 12.15,
+      "time": 11.385,
+      "rms": 0.00024151583178207115
+    },
+    {
+      "variant": "r23",
+      "fragment": 6,
+      "afterToken": 18,
+      "left": 14.76,
+      "right": 16.02,
+      "time": 15.39,
+      "rms": 0.00022886488109945033
+    },
+    {
+      "variant": "r23",
+      "fragment": 7,
+      "afterToken": 20,
+      "left": 16.83,
+      "right": 18.15,
+      "time": 17.49,
+      "rms": 0.0002648180316151933
+    },
+    {
+      "variant": "r23",
+      "fragment": 8,
+      "afterToken": 23,
+      "left": 19.05,
+      "right": 19.77,
+      "time": 19.410041666666668,
+      "rms": 0.00014833892301299232
+    },
+    {
+      "variant": "r23",
+      "fragment": 9,
+      "afterToken": 30,
+      "left": 22.68,
+      "right": 23.22,
+      "time": 22.95,
+      "rms": 0.00025030538538332035
+    },
+    {
+      "variant": "r23",
+      "fragment": 10,
+      "afterToken": 33,
+      "estimatedConnectedBoundary": true,
+      "requiresListening": true,
+      "boundaryNote": "La presa enllaça busca amb un pingüino sense pausa. Frontera estimada entre els dos mots pel reconeixement local, pendent d’audició F10–F11. És un punt d’aturada del reproductor dins del mateix MP3; no s’elimina ni s’enganxa àudio.",
+      "left": 26.7,
+      "right": 26.7,
+      "time": 26.700875,
+      "rms": null,
+      "requestedPauseMissing": true
+    },
+    {
+      "variant": "r23",
+      "fragment": 11,
+      "afterToken": 35,
+      "left": 27.6,
+      "right": 29.07,
+      "time": 28.335,
+      "rms": 0.0008499204862559707
+    },
+    {
+      "variant": "r23",
+      "fragment": 12,
+      "afterToken": 37,
+      "left": 29.76,
+      "right": 30.96,
+      "time": 30.36,
+      "rms": 0.0006247056451682422
+    },
+    {
+      "variant": "r23",
+      "fragment": 13,
+      "afterToken": 40,
+      "left": 31.59,
+      "right": 32.67,
+      "time": 32.13,
+      "rms": 0.0004683126787149012
+    },
+    {
+      "variant": "r23",
+      "fragment": 14,
+      "afterToken": 43,
+      "left": 33.45,
+      "right": 34.59,
+      "time": 34.02,
+      "rms": 0.00040915184563573983
+    },
+    {
+      "variant": "r23",
+      "fragment": 15,
+      "afterToken": 49,
+      "left": 37.14,
+      "right": 37.77,
+      "time": 37.455,
+      "rms": 0.0002811477605550593
+    },
+    {
+      "variant": "r23",
+      "fragment": 16,
+      "afterToken": 52,
+      "left": 39.39,
+      "right": 41.34,
+      "time": 40.365,
+      "rms": 0.00012079205410805173
+    },
+    {
+      "variant": "r23",
+      "fragment": 17,
+      "afterToken": 55,
+      "left": 42.93,
+      "right": 44.73,
+      "time": 43.83,
+      "rms": 0.00031655705453087236
+    },
+    {
+      "variant": "r23",
+      "fragment": 18,
+      "afterToken": 61,
+      "left": 47.032185,
+      "right": 47.58,
+      "time": 47.307208333333335,
+      "rms": 0.0006079451488345938
+    },
+    {
+      "variant": "r23",
+      "fragment": 19,
+      "afterToken": 63,
+      "left": 48.33,
+      "right": 49.62,
+      "time": 48.975,
+      "rms": 0.00022778992338035636
+    },
+    {
+      "variant": "r23",
+      "fragment": 20,
+      "afterToken": 66,
+      "left": 50.76,
+      "right": 52.11,
+      "time": 51.435,
+      "rms": 0.0005366146091882768
+    },
+    {
+      "variant": "r23",
+      "fragment": 21,
+      "afterToken": 73,
+      "left": 55.11,
+      "right": 55.47,
+      "time": 55.29,
+      "rms": 0.0001766991491603282
+    },
+    {
+      "variant": "r23",
+      "fragment": 22,
+      "afterToken": 75,
+      "left": 58.32,
+      "right": 58.77,
+      "time": 58.545,
+      "rms": 0.007232318070381249
+    },
+    {
+      "variant": "r23",
+      "fragment": 23,
+      "afterToken": 77,
+      "left": 59.64,
+      "right": 61.02,
+      "time": 60.33,
+      "rms": 0.0001355658467525853
+    },
+    {
+      "variant": "r23",
+      "fragment": 24,
+      "afterToken": 80,
+      "left": 62.7,
+      "right": 64.23,
+      "time": 63.465,
+      "rms": 0.00007127123222157677
+    },
+    {
+      "variant": "r23",
+      "fragment": 25,
+      "afterToken": 84,
+      "left": 68.37,
+      "right": 68.4,
+      "time": 68.385,
+      "rms": 0.00034658506830467886,
+      "requestedPauseMissing": true,
+      "quietWindowMs": 10,
+      "requiresListening": true
+    },
+    {
+      "variant": "r45",
+      "fragment": 1,
+      "afterToken": 90,
+      "left": 71.37,
+      "right": 72.03,
+      "time": 71.7,
+      "rms": 0.00012482864585717184
+    },
+    {
+      "variant": "r45",
+      "fragment": 2,
+      "afterToken": 98,
+      "left": 75.81,
+      "right": 76.77,
+      "time": 76.29,
+      "rms": 0.0005092242223258886
+    },
+    {
+      "variant": "r45",
+      "fragment": 3,
+      "afterToken": 102,
+      "left": 79.35,
+      "right": 80.04,
+      "time": 79.695,
+      "rms": 0.0005234194664671738
+    },
+    {
+      "variant": "r45",
+      "fragment": 4,
+      "afterToken": 107,
+      "left": 82.17,
+      "right": 82.74,
+      "time": 82.455,
+      "rms": 0.00021132642453838087
+    },
+    {
+      "variant": "r45",
+      "fragment": 5,
+      "afterToken": 114,
+      "left": 85.41,
+      "right": 86.49,
+      "time": 85.95,
+      "rms": 0.0003946420628815904
+    },
+    {
+      "variant": "r45",
+      "fragment": 6,
+      "afterToken": 119,
+      "left": 90.33,
+      "right": 90.66,
+      "time": 90.495,
+      "rms": 0.000485115917677287
+    },
+    {
+      "variant": "r45",
+      "fragment": 7,
+      "afterToken": 124,
+      "left": 91.77,
+      "right": 92.97,
+      "time": 92.37,
+      "rms": 0.0004242473907590904
+    },
+    {
+      "variant": "r45",
+      "fragment": 8,
+      "afterToken": 133,
+      "left": 96.06,
+      "right": 97.23,
+      "time": 96.645,
+      "rms": 0.0003497920003308713
+    },
+    {
+      "variant": "r45",
+      "fragment": 9,
+      "afterToken": 136,
+      "left": 98.22,
+      "right": 99.12,
+      "time": 98.67,
+      "rms": 0.0004298652115262758
+    },
+    {
+      "variant": "r45",
+      "fragment": 10,
+      "afterToken": 145,
+      "left": 102.18,
+      "right": 102.75,
+      "time": 102.465,
+      "rms": 0.000647498462945508
+    },
+    {
+      "variant": "r45",
+      "fragment": 11,
+      "afterToken": 150,
+      "left": 104.16,
+      "right": 104.85,
+      "time": 104.505,
+      "rms": 0.000772483888438666
+    },
+    {
+      "variant": "r45",
+      "fragment": 12,
+      "afterToken": 157,
+      "left": 107.37,
+      "right": 107.73,
+      "time": 107.55,
+      "rms": 0.00039342581466615624
+    },
+    {
+      "variant": "r45",
+      "fragment": 13,
+      "afterToken": 161,
+      "left": 109.26,
+      "right": 110.16,
+      "time": 109.71,
+      "rms": 0.00039263348007264313
+    },
+    {
+      "variant": "r45",
+      "fragment": 14,
+      "afterToken": 168,
+      "left": 113.49,
+      "right": 114.12,
+      "time": 113.805,
+      "rms": 0.0004681365648389418
+    },
+    {
+      "variant": "r68",
+      "fragment": 1,
+      "afterToken": 174,
+      "left": 116.34,
+      "right": 116.97,
+      "time": 116.655,
+      "rms": 0.00036353084234757357
+    },
+    {
+      "variant": "r68",
+      "fragment": 2,
+      "afterToken": 182,
+      "left": 120.15,
+      "right": 120.54,
+      "time": 120.345,
+      "rms": 0.00044450854347934517
+    },
+    {
+      "variant": "r68",
+      "fragment": 3,
+      "afterToken": 188,
+      "left": 124.89,
+      "right": 125.85,
+      "time": 125.37,
+      "rms": 0.00045838843203204686
+    },
+    {
+      "variant": "r68",
+      "fragment": 4,
+      "afterToken": 198,
+      "left": 129.48,
+      "right": 130.32,
+      "time": 129.9,
+      "rms": 0.0004765695456729214
+    },
+    {
+      "variant": "r68",
+      "fragment": 5,
+      "afterToken": 205,
+      "left": 134.37,
+      "right": 134.94,
+      "time": 134.65504166666668,
+      "rms": 0.0004559076618138118
+    },
+    {
+      "variant": "r68",
+      "fragment": 6,
+      "afterToken": 217,
+      "left": 138.66,
+      "right": 139.23,
+      "time": 138.945,
+      "rms": 0.00031020471428845267
+    },
+    {
+      "variant": "r68",
+      "fragment": 7,
+      "afterToken": 229,
+      "left": 143.82,
+      "right": 144.9,
+      "time": 144.36,
+      "rms": 0.00014445569022187413
+    },
+    {
+      "variant": "r68",
+      "fragment": 8,
+      "afterToken": 241,
+      "left": 149.52,
+      "right": 150.21,
+      "time": 149.86504166666666,
+      "rms": 0.00018514451520890634
+    },
+    {
+      "variant": "r68",
+      "fragment": 9,
+      "afterToken": 252,
+      "left": 154.47,
+      "right": 154.95,
+      "time": 154.71004166666665,
+      "rms": 0.005109360005308599
+    },
+    {
+      "variant": "r912",
+      "fragment": 1,
+      "afterToken": 266,
+      "left": 160.53,
+      "right": 161.52,
+      "time": 161.02504166666668,
+      "rms": 0.00019232531880941927
+    },
+    {
+      "variant": "r912",
+      "fragment": 2,
+      "afterToken": 282,
+      "left": 169.38,
+      "right": 170.22,
+      "time": 169.8,
+      "rms": 0.0005446091042572985
+    },
+    {
+      "variant": "r912",
+      "fragment": 3,
+      "afterToken": 301,
+      "left": 176.97,
+      "right": 177.93,
+      "time": 177.45,
+      "rms": 0.000357261554880577
+    },
+    {
+      "variant": "r912",
+      "fragment": 4,
+      "afterToken": 313,
+      "left": 181.408198,
+      "right": 182.28,
+      "time": 181.84320833333334,
+      "rms": 0.000276934060318013
+    },
+    {
+      "variant": "r912",
+      "fragment": 5,
+      "afterToken": 325,
+      "left": 186.3,
+      "right": 187.11,
+      "time": 186.70504166666666,
+      "rms": 0.00015659785293178135
+    }
+  ],
+  "pronunciationValidated": false,
+  "timingProposals": {
+    "requestHash": "cee93677b88a3a84a8d9a94afd27f4a18d0b7124fb73466125efc8ad7d56b3bf",
+    "rawSha256": "aa55d2b3ff9c0ed5bd60306a841072a5dc05cc6280acaefaf87d0afb0107117c",
+    "boundaries": [
+      {
+        "variant": "r23",
+        "fragment": 10,
+        "afterToken": 33,
+        "time": 26.7,
+        "status": "pending-listening",
+        "note": "La presa enllaça busca amb un pingüino sense pausa. Frontera estimada entre els dos mots pel reconeixement local, pendent d’audició F10–F11. És un punt d’aturada del reproductor dins del mateix MP3; no s’elimina ni s’enganxa àudio."
+      }
+    ],
+    "tokens": []
+  },
+  "recognizer": {
+    "language": "es",
+    "model": "vosk-model-small-es-0.42",
+    "modelSha256": "7e62ed4ff73735b092c363257eb122a4cb0fd37768337d0fdfb3c1d0c9dbbaee"
+  }
+}
