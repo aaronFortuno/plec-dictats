@@ -14958,5 +14958,725 @@
         ]
       }
     }
+  },
+  "es-text-011-v1": {
+    "voice": "Aoede",
+    "model": "gemini-3.8-flash-tts",
+    "language": "es",
+    "variety": "es-es",
+    "status": "pending-listening",
+    "pronunciationValidated": false,
+    "sourceTextSha256": "78d751f02178d7d3fddceee2ad9584c77b6d75f9dbb844f909112f8e5d65cc6a",
+    "planHash": "f7d7db2e432224de0e7f2ea86805907432de2ccb0dfa3a510c66bed754801c49",
+    "requestHash": "094e2cd28c1390aa3d80a00796af41f49365ec28674a7c496fe5e51994a75d44",
+    "rawSha256": "b681e9c96668a6eba4b0e287427fd820f31cf9faebe20fccd241ce599ba41adb",
+    "seconds": 201.32,
+    "coverage": 0.9969879518072289,
+    "timing": "editorial-word-ranges+local-vosk+quiet-window",
+    "variants": {
+      "r23": {
+        "label": "2–3 palabras",
+        "path": "assets/audio/texts/es/es011-four-v1/r23.mp3",
+        "seconds": 63.12,
+        "sha256": "e8154e233c6248c2baa6f659c2cb05dacda5b2721df963e1f10ba2e2bc57c627",
+        "bytes": 505580,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "La profesora",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 2,
+            "start": 0,
+            "end": 1.125,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "explica un experimento",
+            "paragraph": 1,
+            "startWord": 3,
+            "endWord": 5,
+            "start": 1.125,
+            "end": 3.3,
+            "cues": []
+          },
+          {
+            "number": 3,
+            "text": "con agua y aceite.",
+            "paragraph": 1,
+            "startWord": 6,
+            "endWord": 9,
+            "start": 3.3,
+            "end": 6.555,
+            "cues": [
+              {
+                "afterWord": 9,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "Álex coloca",
+            "paragraph": 1,
+            "startWord": 10,
+            "endWord": 11,
+            "start": 6.555,
+            "end": 8.73,
+            "cues": []
+          },
+          {
+            "number": 5,
+            "text": "los dos líquidos",
+            "paragraph": 1,
+            "startWord": 12,
+            "endWord": 14,
+            "start": 8.73,
+            "end": 11.62504,
+            "cues": []
+          },
+          {
+            "number": 6,
+            "text": "en un recipiente transparente",
+            "paragraph": 1,
+            "startWord": 15,
+            "endWord": 18,
+            "start": 11.62504,
+            "end": 14.955,
+            "cues": []
+          },
+          {
+            "number": 7,
+            "text": "y los mezcla",
+            "paragraph": 1,
+            "startWord": 19,
+            "endWord": 21,
+            "start": 14.955,
+            "end": 17.205,
+            "cues": []
+          },
+          {
+            "number": 8,
+            "text": "con una cuchara.",
+            "paragraph": 1,
+            "startWord": 22,
+            "endWord": 24,
+            "start": 17.205,
+            "end": 20.77504,
+            "cues": [
+              {
+                "afterWord": 24,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "text": "Después, esperan",
+            "paragraph": 2,
+            "startWord": 25,
+            "endWord": 26,
+            "start": 20.77504,
+            "end": 24.825,
+            "cues": [
+              {
+                "afterWord": 25,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "text": "un rato",
+            "paragraph": 2,
+            "startWord": 27,
+            "endWord": 28,
+            "start": 24.825,
+            "end": 26.67,
+            "cues": []
+          },
+          {
+            "number": 11,
+            "text": "y examinan",
+            "paragraph": 2,
+            "startWord": 29,
+            "endWord": 30,
+            "start": 26.67,
+            "end": 28.68,
+            "cues": []
+          },
+          {
+            "number": 12,
+            "text": "lo que ocurre.",
+            "paragraph": 2,
+            "startWord": 31,
+            "endWord": 33,
+            "start": 28.68,
+            "end": 32.28,
+            "cues": [
+              {
+                "afterWord": 33,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "text": "El aceite",
+            "paragraph": 2,
+            "startWord": 34,
+            "endWord": 35,
+            "start": 32.28,
+            "end": 34.065,
+            "cues": []
+          },
+          {
+            "number": 14,
+            "text": "queda sobre el agua,",
+            "paragraph": 2,
+            "startWord": 36,
+            "endWord": 39,
+            "start": 34.065,
+            "end": 37.26,
+            "cues": [
+              {
+                "afterWord": 39,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "text": "aunque antes parecía",
+            "paragraph": 2,
+            "startWord": 40,
+            "endWord": 42,
+            "start": 37.26,
+            "end": 39.33,
+            "cues": []
+          },
+          {
+            "number": 16,
+            "text": "que se habían mezclado.",
+            "paragraph": 2,
+            "startWord": 43,
+            "endWord": 46,
+            "start": 39.33,
+            "end": 43.335,
+            "cues": [
+              {
+                "afterWord": 46,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "text": "Cada equipo",
+            "paragraph": 3,
+            "startWord": 47,
+            "endWord": 48,
+            "start": 43.335,
+            "end": 45.255,
+            "cues": []
+          },
+          {
+            "number": 18,
+            "text": "escribe un texto",
+            "paragraph": 3,
+            "startWord": 49,
+            "endWord": 51,
+            "start": 45.255,
+            "end": 47.565,
+            "cues": []
+          },
+          {
+            "number": 19,
+            "text": "para explicar",
+            "paragraph": 3,
+            "startWord": 52,
+            "endWord": 53,
+            "start": 47.565,
+            "end": 49.695,
+            "cues": []
+          },
+          {
+            "number": 20,
+            "text": "la experiencia.",
+            "paragraph": 3,
+            "startWord": 54,
+            "endWord": 55,
+            "start": 49.695,
+            "end": 53.16,
+            "cues": [
+              {
+                "afterWord": 55,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "text": "El próximo viernes",
+            "paragraph": 3,
+            "startWord": 56,
+            "endWord": 58,
+            "start": 53.16,
+            "end": 55.275,
+            "cues": []
+          },
+          {
+            "number": 22,
+            "text": "prepararán una exposición",
+            "paragraph": 3,
+            "startWord": 59,
+            "endWord": 61,
+            "start": 55.275,
+            "end": 57.705,
+            "cues": []
+          },
+          {
+            "number": 23,
+            "text": "con sus dibujos.",
+            "paragraph": 3,
+            "startWord": 62,
+            "endWord": 64,
+            "start": 57.705,
+            "end": 63.12,
+            "cues": [
+              {
+                "afterWord": 64,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r45": {
+        "label": "4–5 palabras",
+        "path": "assets/audio/texts/es/es011-four-v1/r45.mp3",
+        "seconds": 53.355,
+        "sha256": "90a3789e106839e8d5dd05a2abaf391b570020e6cc6022a3130c6e972798a01c",
+        "bytes": 427628,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "La profesora explica un experimento",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 5,
+            "start": 0,
+            "end": 5.61,
+            "cues": []
+          },
+          {
+            "number": 2,
+            "text": "con agua y aceite.",
+            "paragraph": 1,
+            "startWord": 6,
+            "endWord": 9,
+            "start": 5.61,
+            "end": 10.515,
+            "cues": [
+              {
+                "afterWord": 9,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Álex coloca los dos líquidos",
+            "paragraph": 1,
+            "startWord": 10,
+            "endWord": 14,
+            "start": 10.515,
+            "end": 13.62,
+            "cues": []
+          },
+          {
+            "number": 4,
+            "text": "en un recipiente transparente",
+            "paragraph": 1,
+            "startWord": 15,
+            "endWord": 18,
+            "start": 13.62,
+            "end": 16.41,
+            "cues": []
+          },
+          {
+            "number": 5,
+            "text": "y los mezcla con una cuchara.",
+            "paragraph": 1,
+            "startWord": 19,
+            "endWord": 24,
+            "start": 16.41,
+            "end": 20.31,
+            "cues": [
+              {
+                "afterWord": 24,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "Después, esperan un rato",
+            "paragraph": 2,
+            "startWord": 25,
+            "endWord": 28,
+            "start": 20.31,
+            "end": 23.76,
+            "cues": [
+              {
+                "afterWord": 25,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "text": "y examinan lo que ocurre.",
+            "paragraph": 2,
+            "startWord": 29,
+            "endWord": 33,
+            "start": 23.76,
+            "end": 26.775,
+            "cues": [
+              {
+                "afterWord": 33,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "text": "El aceite queda sobre el agua,",
+            "paragraph": 2,
+            "startWord": 34,
+            "endWord": 39,
+            "start": 26.775,
+            "end": 29.955,
+            "cues": [
+              {
+                "afterWord": 39,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "text": "aunque antes parecía",
+            "paragraph": 2,
+            "startWord": 40,
+            "endWord": 42,
+            "start": 29.955,
+            "end": 32.85,
+            "cues": []
+          },
+          {
+            "number": 10,
+            "text": "que se habían mezclado.",
+            "paragraph": 2,
+            "startWord": 43,
+            "endWord": 46,
+            "start": 32.85,
+            "end": 37.965,
+            "cues": [
+              {
+                "afterWord": 46,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "text": "Cada equipo escribe un texto",
+            "paragraph": 3,
+            "startWord": 47,
+            "endWord": 51,
+            "start": 37.965,
+            "end": 41.01,
+            "cues": []
+          },
+          {
+            "number": 12,
+            "text": "para explicar la experiencia.",
+            "paragraph": 3,
+            "startWord": 52,
+            "endWord": 55,
+            "start": 41.01,
+            "end": 46.02,
+            "cues": [
+              {
+                "afterWord": 55,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "text": "El próximo viernes",
+            "paragraph": 3,
+            "startWord": 56,
+            "endWord": 58,
+            "start": 46.02,
+            "end": 48.525,
+            "cues": []
+          },
+          {
+            "number": 14,
+            "text": "prepararán una exposición con sus dibujos.",
+            "paragraph": 3,
+            "startWord": 59,
+            "endWord": 64,
+            "start": 48.525,
+            "end": 53.355,
+            "cues": [
+              {
+                "afterWord": 64,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r68": {
+        "label": "6–8 palabras",
+        "path": "assets/audio/texts/es/es011-four-v1/r68.mp3",
+        "seconds": 44.085,
+        "sha256": "45ad9c7721ddad7d4c9d9b77fe27cfbb165d763f55eb0a00baa8eac25770ebf9",
+        "bytes": 353324,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "La profesora explica un experimento con agua y aceite.",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 9,
+            "start": 0,
+            "end": 5.475,
+            "cues": [
+              {
+                "afterWord": 9,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "text": "Álex coloca los dos líquidos en un recipiente transparente",
+            "paragraph": 1,
+            "startWord": 10,
+            "endWord": 18,
+            "start": 5.475,
+            "end": 9.39,
+            "cues": []
+          },
+          {
+            "number": 3,
+            "text": "y los mezcla con una cuchara.",
+            "paragraph": 1,
+            "startWord": 19,
+            "endWord": 24,
+            "start": 9.39,
+            "end": 13.03504,
+            "cues": [
+              {
+                "afterWord": 24,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "Después, esperan un rato y examinan lo que ocurre.",
+            "paragraph": 2,
+            "startWord": 25,
+            "endWord": 33,
+            "start": 13.03504,
+            "end": 22.27504,
+            "cues": [
+              {
+                "afterWord": 25,
+                "text": "Coma"
+              },
+              {
+                "afterWord": 33,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "El aceite queda sobre el agua,",
+            "paragraph": 2,
+            "startWord": 34,
+            "endWord": 39,
+            "start": 22.27504,
+            "end": 26.4,
+            "cues": [
+              {
+                "afterWord": 39,
+                "text": "Coma"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "aunque antes parecía que se habían mezclado.",
+            "paragraph": 2,
+            "startWord": 40,
+            "endWord": 46,
+            "start": 26.4,
+            "end": 31.48504,
+            "cues": [
+              {
+                "afterWord": 46,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "text": "Cada equipo escribe un texto para explicar la experiencia.",
+            "paragraph": 3,
+            "startWord": 47,
+            "endWord": 55,
+            "start": 31.48504,
+            "end": 37.65,
+            "cues": [
+              {
+                "afterWord": 55,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "text": "El próximo viernes prepararán una exposición con sus dibujos.",
+            "paragraph": 3,
+            "startWord": 56,
+            "endWord": 64,
+            "start": 37.65,
+            "end": 44.085,
+            "cues": [
+              {
+                "afterWord": 64,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      },
+      "r912": {
+        "label": "9–12 palabras",
+        "path": "assets/audio/texts/es/es011-four-v1/r912.mp3",
+        "seconds": 40.76,
+        "sha256": "5d9b6fab62a55c23784c5375104fea448c314808bc3fc4f6db7bd4b7e467727d",
+        "bytes": 326828,
+        "fragments": [
+          {
+            "number": 1,
+            "text": "La profesora explica un experimento con agua y aceite.",
+            "paragraph": 1,
+            "startWord": 1,
+            "endWord": 9,
+            "start": 0,
+            "end": 5.71504,
+            "cues": [
+              {
+                "afterWord": 9,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "text": "Álex coloca los dos líquidos en un recipiente transparente y los mezcla con una cuchara.",
+            "paragraph": 1,
+            "startWord": 10,
+            "endWord": 24,
+            "start": 5.71504,
+            "end": 13.96504,
+            "cues": [
+              {
+                "afterWord": 24,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "text": "Después, esperan un rato y examinan lo que ocurre.",
+            "paragraph": 2,
+            "startWord": 25,
+            "endWord": 33,
+            "start": 13.96504,
+            "end": 21.66004,
+            "cues": [
+              {
+                "afterWord": 25,
+                "text": "Coma"
+              },
+              {
+                "afterWord": 33,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "text": "El aceite queda sobre el agua, aunque antes parecía que se habían mezclado.",
+            "paragraph": 2,
+            "startWord": 34,
+            "endWord": 46,
+            "start": 21.66004,
+            "end": 29.28,
+            "cues": [
+              {
+                "afterWord": 39,
+                "text": "Coma"
+              },
+              {
+                "afterWord": 46,
+                "text": "Punto y aparte"
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "text": "Cada equipo escribe un texto para explicar la experiencia.",
+            "paragraph": 3,
+            "startWord": 47,
+            "endWord": 55,
+            "start": 29.28,
+            "end": 35.295,
+            "cues": [
+              {
+                "afterWord": 55,
+                "text": "Punto y seguido"
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "text": "El próximo viernes prepararán una exposición con sus dibujos.",
+            "paragraph": 3,
+            "startWord": 56,
+            "endWord": 64,
+            "start": 35.295,
+            "end": 40.76,
+            "cues": [
+              {
+                "afterWord": 64,
+                "text": "Punto final"
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 }
