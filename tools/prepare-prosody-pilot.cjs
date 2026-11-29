@@ -88,3 +88,4 @@ async function main(){
  console.log(JSON.stringify({seconds:duration,coverage,variants:Object.values(variants).map(v=>({label:v.label,seconds:v.seconds,fragments:v.fragments.length})),newSynthesisRequests:0}));
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1;});
+module.exports={timingWords};

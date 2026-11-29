@@ -22,7 +22,7 @@ El catàleg mostra en una mateixa fila el mot, els focus i les columnes IPA: cat
 
 La [primera edició castellana](docs/CASTELLA.md) té la ruta `/es/`. Comparteix el preparador, els fulls i l’exportació del catàleg amb la versió catalana, amb 350 mots bàsics i focus propis. Els codis castellans comencen per `ES-`. El dictat oral i el catàleg reprodueixen els 350 mots amb «Español de España · Elvira». Les instruccions de l’alumnat estan disponibles per escrit.
 
-**Frases** permet preparar textos complets amb model plegable, mots del focus ressaltats i escaletes de quatre ritmes. Els divuit lots CA007–CA012 i ES001–ES012, aprovats pel docent, es publiquen progressivament amb Aoede. Els textos amb àudio disponible es poden escoltar sencers des d’**Escaleta** o fer com a dictat per fragments. Cada gravació continua pendent d’audició; les marques d’error i les observacions es poden copiar com un sol text. La producció respecta dos minuts entre enviaments i deu peticions diàries compartides amb Sentit. Vegeu [la producció de Frases](docs/DICTATS-TEXT.md#producció-autoritzada-de-divuit-lots--153).
+**Frases** permet preparar textos complets amb model plegable, mots del focus ressaltats i escaletes de quatre ritmes. Els divuit lots CA007–CA012 i ES001–ES012, aprovats pel docent, estan disponibles amb Aoede. ES005, ES007 i ES012 incorporen una lectura corregida i conserven les altres tres originals. Els textos amb àudio disponible es poden escoltar sencers des d’**Escaleta** o fer com a dictat per fragments. Cada gravació continua pendent d’audició; les marques d’error i les observacions es poden copiar com un sol text. La producció respecta dos minuts entre enviaments i deu peticions diàries compartides amb Sentit. Vegeu [la producció de Frases](docs/DICTATS-TEXT.md#producció-autoritzada-de-divuit-lots--153).
 
 ## Preparar els àudios
 
@@ -178,7 +178,7 @@ El servidor mostra l'adreça local (per defecte, `http://127.0.0.1:4176`). `buil
 
 ## Versions
 
-La interfície actual és **1.53**. Els increments funcionals dins de V1 segueixen 1.9, 1.10, 1.11…; una correcció puntual pot usar 1.16.1. S’han renumerat les etiquetes visuals 2.0–2.5 com a 1.10–1.15 al changelog i al footer. Els protocols de llavors V1/V2 i els identificadors immutables del banc són independents de la versió de la interfície.
+La interfície actual és **1.53.1**. Els increments funcionals dins de V1 segueixen 1.9, 1.10, 1.11…; una correcció puntual pot usar 1.16.1. S’han renumerat les etiquetes visuals 2.0–2.5 com a 1.10–1.15 al changelog i al footer. Els protocols de llavors V1/V2 i els identificadors immutables del banc són independents de la versió de la interfície.
 
 ## GitHub Pages i llicències
 

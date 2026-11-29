@@ -6,6 +6,7 @@ const batchId='ll01-four-rhythms-v1',T=require('../text-dictations.js'),P=requir
 const sha=value=>createHash('sha256').update(value).digest('hex');
 async function read(file,fallback){try{return JSON.parse(await fs.readFile(file,'utf8'));}catch(e){if(e.code==='ENOENT')return fallback;throw e;}}
 function compile(selectedBatch=batchId){
+ if(selectedBatch===require('./prosody-repair-batch.cjs').batchId)return require('./prosody-repair-batch.cjs').compile();
  if(require('./prosody-approved-batch.cjs').supports(selectedBatch))return require('./prosody-approved-batch.cjs').compile(selectedBatch);
  if(/^ca00[3-6]-four-rhythms-v1$/.test(selectedBatch))return require('./prosody-new-batch.cjs').compile(selectedBatch);
  if(!['ll01-four-rhythms-v1','ll02-four-rhythms-v1'].includes(selectedBatch))throw Error('Lot desconegut.');
@@ -50,6 +51,7 @@ async function main(){
  if(approval?.status!=='approved-for-pilot'||approval.requestHash!==built.requestHash||approval.planHash!==built.planHash||approval.voice!=='Aoede'||approval.approvedBy!=='docent'||!approval.confirmation)throw Error('Falta una aprovació vigent del lot exacte. Cap petició enviada.');
  const attemptFile=path.join(folder,'attempt.json'),old=await read(attemptFile,null),resume=process.argv.includes('--resume');
  if(old?.status==='received'){console.log('Presa ja conservada; zero peticions noves.');return;}
+ if(!old){const receipt=await read(path.join(root,'audio/texts/batches',batchId+'-receipt.json'),null),hold=await read(path.join(root,'audio/texts/batches',batchId+'-hold.json'),null);if(receipt){if(receipt.requestHash!==built.requestHash||receipt.planHash!==built.planHash||receipt.newSynthesisRequests!==1)throw Error('El rebut publicat no correspon al lot. Cap petició nova.');console.log('Lot ja documentat al repositori; zero peticions noves.');return;}if(hold)throw Error('La presa original està documentada com a apartada o corregida. Cap petició nova.');}
  if(old&&!resume)throw Error('Hi ha un intent previ: recuperar només la seva interacció, sense reenviar.');
  const interaction=await read(path.join(folder,'interaction.json'),null);
  if(resume&&(!interaction?.id||interaction.requestHash!==built.requestHash))throw Error('No hi ha una interacció compatible per recuperar.');
@@ -74,7 +76,7 @@ async function main(){
   await fs.writeFile(path.join(folder,'response.json'),JSON.stringify(result));
   let audio,recovery;try{audio=require('../../sentit/tools/gemini-result.cjs').collectAudio(result).audio;}catch(error){const clips=(result.steps??[]).flatMap(s=>s.content??[]).filter(c=>c.type==='audio');if(clips.length!==1)throw error;const bytes=Buffer.from(clips[0].data,'base64');await fs.writeFile(path.join(folder,'provider-wave.wav'),bytes);const recovered=require('./streamed-text-wave.cjs').recoverStreamedWave(bytes);audio=recovered.audio;recovery=recovered.report;await fs.writeFile(path.join(folder,'recovery.json'),JSON.stringify(recovery,null,2));}
   await fs.writeFile(path.join(folder,'raw.wav'),audio);await fs.writeFile(attemptFile,JSON.stringify({status:'received',requestHash:built.requestHash,planHash:built.planHash,providerId:result.id,rawSha256:sha(audio),usage:result.usage??null,recovery:!!recovery,receivedAt:new Date().toISOString()},null,2));
-  console.log('Quatre variants rebudes. Pendent de comprovació local i integració en revisió.');
+  console.log((built.estimate.renditions??4)+' lectures rebudes. Pendent de comprovació local i integració en revisió.');
  }finally{await lock.close();await fs.unlink(lockPath);}
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1;});

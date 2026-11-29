@@ -1,0 +1,768 @@
+{
+  "id": "es012-four-rhythms-v1",
+  "requestHash": "c4cc9a1c3d07cbb717ef039e757f84b949adb34324df8a4a151ec67b4c9c4b8f",
+  "planHash": "5f02b20c612eb16d0d110dc87fbfb7ccc34c0f4f5e83312a416b140fa2684ad4",
+  "voice": "Aoede",
+  "newSynthesisRequests": 1,
+  "actualSeconds": 204.625,
+  "originalSeconds": 220.56,
+  "estimate": {
+    "renditions": 4,
+    "spokenWords": 340,
+    "cueCount": 36,
+    "plannedPauseSeconds": 94.8,
+    "nominalSeconds": 252,
+    "conservativeSeconds": 372,
+    "maximumSeconds": 390,
+    "withinDurationBudget": true,
+    "remainingSeconds": 18,
+    "nominalWpm": 130,
+    "conservativeWpm": 95,
+    "safetyFactor": 1.2,
+    "estimatedInputTokens": 6936
+  },
+  "coverage": 0.9882352941176471,
+  "expectedSpokenWords": 340,
+  "recognizedSpokenWords": 339,
+  "unmatchedWords": [
+    {
+      "token": 220,
+      "word": "miren",
+      "variant": "r23",
+      "sourceBatchId": "es005-es007-es012-repair-v1"
+    },
+    {
+      "token": 109,
+      "word": "hacer",
+      "variant": "r45",
+      "sourceBatchId": "es012-four-rhythms-v1"
+    },
+    {
+      "token": 204,
+      "word": "aula",
+      "variant": "r68",
+      "sourceBatchId": "es012-four-rhythms-v1"
+    },
+    {
+      "token": 209,
+      "word": "escuchan",
+      "variant": "r68",
+      "sourceBatchId": "es012-four-rhythms-v1"
+    }
+  ],
+  "asrNote": "Local Spanish timing assistance; no pronunciation certification. Three original complete readings and one reading from the single shared authorized repair batch.",
+  "rawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650",
+  "usage": {
+    "total_tokens": 6032,
+    "total_input_tokens": 518,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 518
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 5514,
+    "output_tokens_by_modality": [
+      {
+        "modality": "audio",
+        "tokens": 5514
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 518
+  },
+  "recognizer": {
+    "language": "es",
+    "model": "vosk-model-small-es-0.42",
+    "modelSha256": "7e62ed4ff73735b092c363257eb122a4cb0fd37768337d0fdfb3c1d0c9dbbaee"
+  },
+  "assemblyHash": "db2d830b29108bbab0acfb9ea2baa447a21c5600b6f9c072044c0ec28fc7d7d8",
+  "takeLayout": "assembled-complete-variants",
+  "variantSources": {
+    "r23": {
+      "batchId": "es005-es007-es012-repair-v1",
+      "requestHash": "684ae9a3a37dda2d99338ca6cad1d6f29afe9739c5c7a5812e22b29fec4ab51c",
+      "planHash": "ec63d7f440ef4979c8bf9eb9a4bb55885619708a1f8dd5f3f97907d55d9fe4c9",
+      "rawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5",
+      "range": [
+        97.535,
+        160.26
+      ],
+      "sampleRange": [
+        2340840,
+        3846240
+      ],
+      "pcmSha256": "48ece266c2ed926b6b984d5febc8bdf66ff1b696c59d98e1d8bd84a86bb8168b"
+    },
+    "r45": {
+      "batchId": "es012-four-rhythms-v1",
+      "requestHash": "c4cc9a1c3d07cbb717ef039e757f84b949adb34324df8a4a151ec67b4c9c4b8f",
+      "planHash": "5f02b20c612eb16d0d110dc87fbfb7ccc34c0f4f5e83312a416b140fa2684ad4",
+      "rawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650",
+      "range": [
+        78.66,
+        130.09504166666667
+      ],
+      "sampleRange": [
+        1887840,
+        3122281
+      ],
+      "pcmSha256": "ceb3c17b6dd4b644b135ef44307be4be8c157d163e8502aaf3c2851e6acb9da6"
+    },
+    "r68": {
+      "batchId": "es012-four-rhythms-v1",
+      "requestHash": "c4cc9a1c3d07cbb717ef039e757f84b949adb34324df8a4a151ec67b4c9c4b8f",
+      "planHash": "5f02b20c612eb16d0d110dc87fbfb7ccc34c0f4f5e83312a416b140fa2684ad4",
+      "rawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650",
+      "range": [
+        130.09504166666667,
+        179.7
+      ],
+      "sampleRange": [
+        3122281,
+        4312800
+      ],
+      "pcmSha256": "e9258fd97a80bb5aab02b0b60b238f0fdd47895bc5c0eacddeb826ce3d7a4578"
+    },
+    "r912": {
+      "batchId": "es012-four-rhythms-v1",
+      "requestHash": "c4cc9a1c3d07cbb717ef039e757f84b949adb34324df8a4a151ec67b4c9c4b8f",
+      "planHash": "5f02b20c612eb16d0d110dc87fbfb7ccc34c0f4f5e83312a416b140fa2684ad4",
+      "rawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650",
+      "range": [
+        179.7,
+        220.56
+      ],
+      "sampleRange": [
+        4312800,
+        5293440
+      ],
+      "pcmSha256": "9dc880ea625d07c7856a04b3e5a35d2c600f9fed05688f91d5c1e30d200892d3"
+    }
+  },
+  "repair": {
+    "batchId": "es005-es007-es012-repair-v1",
+    "requestHash": "684ae9a3a37dda2d99338ca6cad1d6f29afe9739c5c7a5812e22b29fec4ab51c",
+    "planHash": "ec63d7f440ef4979c8bf9eb9a4bb55885619708a1f8dd5f3f97907d55d9fe4c9",
+    "rawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5",
+    "variant": "r23"
+  },
+  "cuts": [
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 1,
+      "afterToken": 170,
+      "time": 101.985,
+      "rms": 0.00017754810304638618,
+      "left": 101.31,
+      "right": 102.66,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 2,
+      "afterToken": 172,
+      "time": 104.565,
+      "rms": 0.0001993253849467475,
+      "left": 103.98,
+      "right": 105.15,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 3,
+      "afterToken": 179,
+      "time": 108.495,
+      "rms": 0.0013050732953533044,
+      "left": 108,
+      "right": 108.99,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 4,
+      "afterToken": 181,
+      "time": 110.67,
+      "rms": 0.0011733246486260395,
+      "left": 110.25,
+      "right": 111.09,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 5,
+      "afterToken": 184,
+      "time": 113.055,
+      "rms": 0.0011006301807806576,
+      "left": 112.68,
+      "right": 113.43,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 6,
+      "afterToken": 187,
+      "time": 115.05,
+      "rms": 0.00038154601287994345,
+      "left": 114.69,
+      "right": 115.41,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 7,
+      "afterToken": 190,
+      "time": 116.895,
+      "rms": 0.0002673192941934797,
+      "left": 116.55,
+      "right": 117.24,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 8,
+      "afterToken": 195,
+      "time": 119.97,
+      "rms": 0.0011900820238785823,
+      "left": 119.7,
+      "right": 120.24,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 9,
+      "afterToken": 197,
+      "time": 122.19,
+      "rms": 0.00014376230429082756,
+      "left": 121.5,
+      "right": 122.88,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 10,
+      "afterToken": 200,
+      "time": 124.335,
+      "rms": 0.0003263978270677604,
+      "left": 123.69,
+      "right": 124.98,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 11,
+      "afterToken": 202,
+      "time": 126.375,
+      "rms": 0.00034925631592035996,
+      "left": 125.76,
+      "right": 126.99,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 12,
+      "afterToken": 205,
+      "time": 128.82,
+      "rms": 0.00027881931723010745,
+      "left": 128.16,
+      "right": 129.48,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 13,
+      "afterToken": 210,
+      "time": 132.66004166666667,
+      "rms": 0.00011661582158845243,
+      "left": 132.18,
+      "right": 133.14,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 14,
+      "afterToken": 212,
+      "time": 134.22,
+      "rms": 0.006152275503880058,
+      "left": 133.98,
+      "right": 134.46,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 15,
+      "afterToken": 215,
+      "time": 135.75,
+      "rms": 0.0002852584261711889,
+      "left": 135.51,
+      "right": 135.99,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 16,
+      "afterToken": 218,
+      "time": 137.325,
+      "rms": 0.0005674666174858643,
+      "left": 137.1,
+      "right": 137.55,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 17,
+      "afterToken": 225,
+      "time": 140.445,
+      "rms": 0.00020534271247287008,
+      "left": 140.07,
+      "right": 140.82,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 18,
+      "afterToken": 227,
+      "time": 141.855,
+      "rms": 0.0003716253981345416,
+      "left": 141.6,
+      "right": 142.11,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 19,
+      "afterToken": 231,
+      "time": 144.34504166666667,
+      "rms": 0.00033001871815881726,
+      "left": 144.12,
+      "right": 144.57,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 20,
+      "afterToken": 233,
+      "time": 146.34,
+      "rms": 0.00023534755122986049,
+      "left": 145.92,
+      "right": 146.76,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 21,
+      "afterToken": 239,
+      "time": 150.15,
+      "rms": 0.00021606143582925867,
+      "left": 149.73,
+      "right": 150.57,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 22,
+      "afterToken": 241,
+      "time": 151.86004166666666,
+      "rms": 0.00032866961736457566,
+      "left": 151.47,
+      "right": 152.25,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 23,
+      "afterToken": 244,
+      "time": 154.95004166666666,
+      "rms": 0.00021856584205150333,
+      "left": 154.59,
+      "right": 155.31,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r23",
+      "fragment": 24,
+      "afterToken": 247,
+      "time": 157.30504166666665,
+      "rms": 0.0007375261151106865,
+      "left": 157.08,
+      "right": 157.53,
+      "sourceBatchId": "es005-es007-es012-repair-v1",
+      "sourceRawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 1,
+      "afterToken": 91,
+      "time": 84.09,
+      "rms": 0.00021224714140900982,
+      "left": 83.58,
+      "right": 84.6,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 2,
+      "afterToken": 98,
+      "time": 88.44,
+      "rms": 0.0002685033864815432,
+      "left": 88.05,
+      "right": 88.83,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 3,
+      "afterToken": 103,
+      "time": 91.83,
+      "rms": 0.00046292468574746085,
+      "left": 91.23,
+      "right": 92.43,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 4,
+      "afterToken": 106,
+      "time": 93.99,
+      "rms": 0.00019660067930174133,
+      "left": 93.66,
+      "right": 94.32,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 5,
+      "afterToken": 114,
+      "time": 99.09,
+      "rms": 0.00016408224592515323,
+      "left": 98.55,
+      "right": 99.63,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 6,
+      "afterToken": 119,
+      "time": 101.52,
+      "rms": 0.0001523333651923822,
+      "left": 101.01,
+      "right": 102.03,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 7,
+      "afterToken": 129,
+      "time": 105.945,
+      "rms": 0.0007774548938342987,
+      "left": 105.54,
+      "right": 106.35,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 8,
+      "afterToken": 134,
+      "time": 108.435,
+      "rms": 0.00047695209389548313,
+      "left": 107.91,
+      "right": 108.96,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 9,
+      "afterToken": 137,
+      "time": 110.52,
+      "rms": 0.0006357030182592578,
+      "left": 109.98,
+      "right": 111.06,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 10,
+      "afterToken": 144,
+      "time": 114.315,
+      "rms": 0.0008346815645738097,
+      "left": 114,
+      "right": 114.63,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 11,
+      "afterToken": 150,
+      "time": 117.855,
+      "rms": 0.00043918857735565544,
+      "left": 117.42,
+      "right": 118.29,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 12,
+      "afterToken": 158,
+      "time": 121.815,
+      "rms": 0.0014582119600985701,
+      "left": 121.62,
+      "right": 122.01,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r45",
+      "fragment": 13,
+      "afterToken": 163,
+      "time": 125.37,
+      "rms": 0.00021686366630378146,
+      "left": 125.04,
+      "right": 125.7,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 1,
+      "afterToken": 183,
+      "time": 137.83504166666665,
+      "rms": 0.00039624159838742726,
+      "left": 137.31,
+      "right": 138.36,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 2,
+      "afterToken": 188,
+      "time": 141.42004166666666,
+      "rms": 0.0002663776997214304,
+      "left": 141.03,
+      "right": 141.81,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 3,
+      "afterToken": 199,
+      "time": 147.72004166666667,
+      "rms": 0.0002337219491445452,
+      "left": 147.3,
+      "right": 148.14,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 4,
+      "afterToken": 204,
+      "time": 150.255,
+      "rms": 0.0003448733880714076,
+      "left": 149.88,
+      "right": 150.63,
+      "asrBoundaryUncertain": true,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 5,
+      "afterToken": 214,
+      "time": 154.875,
+      "rms": 0.00024801204717235975,
+      "left": 154.44,
+      "right": 155.31,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 6,
+      "afterToken": 219,
+      "time": 157.32004166666667,
+      "rms": 0.0003172825385905725,
+      "left": 156.96,
+      "right": 157.68,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 7,
+      "afterToken": 229,
+      "time": 162.51,
+      "rms": 0.00034098927136403973,
+      "left": 161.94,
+      "right": 163.08,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 8,
+      "afterToken": 235,
+      "time": 167.10004166666667,
+      "rms": 0.00017596191376328314,
+      "left": 166.5,
+      "right": 167.7,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r68",
+      "fragment": 9,
+      "afterToken": 243,
+      "time": 171.72004166666667,
+      "rms": 0.00042672807079179996,
+      "left": 171.36,
+      "right": 172.08,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r912",
+      "fragment": 1,
+      "afterToken": 268,
+      "time": 187.14,
+      "rms": 0.00013316881776515753,
+      "left": 186.72,
+      "right": 187.56,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r912",
+      "fragment": 2,
+      "afterToken": 284,
+      "time": 194.655,
+      "rms": 0.0005188530538306804,
+      "left": 194.46,
+      "right": 194.85,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r912",
+      "fragment": 3,
+      "afterToken": 299,
+      "time": 200.025,
+      "rms": 0.00028194028090855494,
+      "left": 199.59,
+      "right": 200.46,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r912",
+      "fragment": 4,
+      "afterToken": 314,
+      "time": 205.695,
+      "rms": 0.000293835708233268,
+      "left": 205.44,
+      "right": 205.95,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "variant": "r912",
+      "fragment": 5,
+      "afterToken": 328,
+      "time": 212.4,
+      "rms": 0.0001768966887962578,
+      "left": 212.13,
+      "right": 212.67,
+      "sourceBatchId": "es012-four-rhythms-v1",
+      "sourceRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650"
+    }
+  ],
+  "pronunciationValidated": false
+}

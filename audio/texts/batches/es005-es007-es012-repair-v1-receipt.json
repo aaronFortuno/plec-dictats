@@ -1,0 +1,904 @@
+{
+  "id": "es005-es007-es012-repair-v1",
+  "requestHash": "684ae9a3a37dda2d99338ca6cad1d6f29afe9739c5c7a5812e22b29fec4ab51c",
+  "planHash": "ec63d7f440ef4979c8bf9eb9a4bb55885619708a1f8dd5f3f97907d55d9fe4c9",
+  "voice": "Aoede",
+  "newSynthesisRequests": 1,
+  "actualSeconds": 160.26,
+  "estimate": {
+    "renditions": 3,
+    "spokenWords": 251,
+    "cueCount": 26,
+    "plannedPauseSeconds": 74,
+    "nominalSeconds": 190,
+    "conservativeSeconds": 280,
+    "maximumSeconds": 390,
+    "withinDurationBudget": true,
+    "remainingSeconds": 110,
+    "estimatedInputTokens": 6654
+  },
+  "rawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5",
+  "usage": {
+    "total_tokens": 4380,
+    "total_input_tokens": 373,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 373
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 4007,
+    "output_tokens_by_modality": [
+      {
+        "modality": "audio",
+        "tokens": 4007
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 373
+  },
+  "recognizer": {
+    "language": "es",
+    "model": "vosk-model-small-es-0.42",
+    "modelSha256": "7e62ed4ff73735b092c363257eb122a4cb0fd37768337d0fdfb3c1d0c9dbbaee"
+  },
+  "targets": {
+    "es-text-005-v1": {
+      "expectedText": "En el barrio han preparado una biblioteca viajera.",
+      "wordRange": [
+        1,
+        8
+      ],
+      "recognized": [
+        {
+          "wordIndex": 1,
+          "expected": "En",
+          "heard": "en",
+          "start": 0,
+          "end": 0.18
+        },
+        {
+          "wordIndex": 2,
+          "expected": "el",
+          "heard": "el",
+          "start": 0.18,
+          "end": 0.3
+        },
+        {
+          "wordIndex": 3,
+          "expected": "barrio",
+          "heard": "barrio",
+          "start": 0.3,
+          "end": 0.81
+        },
+        {
+          "wordIndex": 4,
+          "expected": "han",
+          "heard": "han",
+          "start": 1.83,
+          "end": 2.07
+        },
+        {
+          "wordIndex": 5,
+          "expected": "preparado",
+          "heard": "preparado",
+          "start": 2.074037,
+          "end": 2.7
+        },
+        {
+          "wordIndex": 6,
+          "expected": "una",
+          "heard": "una",
+          "start": 2.7,
+          "end": 3
+        },
+        {
+          "wordIndex": 7,
+          "expected": "biblioteca",
+          "heard": "biblioteca",
+          "start": 3,
+          "end": 3.75
+        },
+        {
+          "wordIndex": 8,
+          "expected": "viajera.",
+          "heard": "viajera",
+          "start": 3.75,
+          "end": 4.35
+        }
+      ]
+    },
+    "es-text-007-v1": {
+      "expectedText": "Quique prepara un almuerzo para compartir en el parque.",
+      "wordRange": [
+        1,
+        9
+      ],
+      "recognized": [
+        {
+          "wordIndex": 1,
+          "expected": "Quique",
+          "heard": "quique",
+          "start": 53.52,
+          "end": 54.06
+        },
+        {
+          "wordIndex": 2,
+          "expected": "prepara",
+          "heard": "prepara",
+          "start": 54.21,
+          "end": 54.81
+        },
+        {
+          "wordIndex": 3,
+          "expected": "un",
+          "heard": "un",
+          "start": 54.81,
+          "end": 55.05
+        },
+        {
+          "wordIndex": 4,
+          "expected": "almuerzo",
+          "heard": "almuerzo",
+          "start": 55.073236,
+          "end": 55.86
+        },
+        {
+          "wordIndex": 5,
+          "expected": "para",
+          "heard": "para",
+          "start": 55.89,
+          "end": 56.19
+        },
+        {
+          "wordIndex": 6,
+          "expected": "compartir",
+          "heard": "compartir",
+          "start": 56.19,
+          "end": 56.97
+        },
+        {
+          "wordIndex": 7,
+          "expected": "en",
+          "heard": "en",
+          "start": 56.97,
+          "end": 57.09
+        },
+        {
+          "wordIndex": 8,
+          "expected": "el",
+          "heard": "el",
+          "start": 57.09,
+          "end": 57.21
+        },
+        {
+          "wordIndex": 9,
+          "expected": "parque.",
+          "heard": "parque",
+          "start": 57.21,
+          "end": 57.78
+        }
+      ]
+    },
+    "es-text-012-v1": {
+      "expectedText": "escribieron el principio",
+      "wordRange": [
+        12,
+        14
+      ],
+      "recognized": [
+        {
+          "wordIndex": 12,
+          "expected": "escribieron",
+          "heard": "escribieron",
+          "start": 111.09,
+          "end": 111.78
+        },
+        {
+          "wordIndex": 13,
+          "expected": "el",
+          "heard": "el",
+          "start": 111.78,
+          "end": 111.87
+        },
+        {
+          "wordIndex": 14,
+          "expected": "principio",
+          "heard": "principio",
+          "start": 111.87,
+          "end": 112.68
+        }
+      ]
+    }
+  },
+  "variants": {
+    "es-text-005-v1": {
+      "variant": "r45",
+      "label": "4–5 palabras",
+      "path": "assets/audio/texts/es/es005-four-v1/r45.mp3",
+      "seconds": 53.25,
+      "sha256": "c4d310778deeb8f51e85c097dedea9e9fba305427428e76354e50ff24be6f462",
+      "bytes": 426668,
+      "source": {
+        "batchId": "es005-es007-es012-repair-v1",
+        "requestHash": "684ae9a3a37dda2d99338ca6cad1d6f29afe9739c5c7a5812e22b29fec4ab51c",
+        "planHash": "ec63d7f440ef4979c8bf9eb9a4bb55885619708a1f8dd5f3f97907d55d9fe4c9",
+        "rawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5",
+        "range": [
+          0,
+          53.25
+        ],
+        "sampleRange": [
+          0,
+          1278000
+        ],
+        "pcmSha256": "89a78432d7d996d98d6524d6426b582fe8e152474ac9fb4a561f09c03898b4f4"
+      },
+      "fragments": [
+        {
+          "number": 1,
+          "text": "En el barrio",
+          "paragraph": 1,
+          "startWord": 1,
+          "endWord": 3,
+          "start": 0,
+          "end": 1.32004,
+          "cues": []
+        },
+        {
+          "number": 2,
+          "text": "han preparado una biblioteca viajera.",
+          "paragraph": 1,
+          "startWord": 4,
+          "endWord": 8,
+          "start": 1.32004,
+          "end": 6.18,
+          "cues": [
+            {
+              "afterWord": 8,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Cada viernes, dos vecinas",
+          "paragraph": 1,
+          "startWord": 9,
+          "endWord": 12,
+          "start": 6.18,
+          "end": 11.68504,
+          "cues": [
+            {
+              "afterWord": 10,
+              "text": "Coma"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "llevan libros a la plaza",
+          "paragraph": 1,
+          "startWord": 13,
+          "endWord": 17,
+          "start": 11.68504,
+          "end": 14.535,
+          "cues": []
+        },
+        {
+          "number": 5,
+          "text": "en una vieja bicicleta.",
+          "paragraph": 1,
+          "startWord": 18,
+          "endWord": 21,
+          "start": 14.535,
+          "end": 18.39004,
+          "cues": [
+            {
+              "afterWord": 21,
+              "text": "Punto y aparte"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Bruno busca una aventura",
+          "paragraph": 2,
+          "startWord": 22,
+          "endWord": 25,
+          "start": 18.39004,
+          "end": 21.43504,
+          "cues": []
+        },
+        {
+          "number": 7,
+          "text": "de barcos y su amiga",
+          "paragraph": 2,
+          "startWord": 26,
+          "endWord": 30,
+          "start": 21.43504,
+          "end": 24.885,
+          "cues": []
+        },
+        {
+          "number": 8,
+          "text": "elige un libro de animales.",
+          "paragraph": 2,
+          "startWord": 31,
+          "endWord": 35,
+          "start": 24.885,
+          "end": 29.85,
+          "cues": [
+            {
+              "afterWord": 35,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Ambos se sientan",
+          "paragraph": 2,
+          "startWord": 36,
+          "endWord": 38,
+          "start": 29.85,
+          "end": 33.39,
+          "cues": []
+        },
+        {
+          "number": 10,
+          "text": "en un banco para leer.",
+          "paragraph": 2,
+          "startWord": 39,
+          "endWord": 43,
+          "start": 33.39,
+          "end": 37.47,
+          "cues": [
+            {
+              "afterWord": 43,
+              "text": "Punto y aparte"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Antes de volver a casa,",
+          "paragraph": 3,
+          "startWord": 44,
+          "endWord": 48,
+          "start": 37.47,
+          "end": 40.695,
+          "cues": [
+            {
+              "afterWord": 48,
+              "text": "Coma"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "anotan los libros que se llevan.",
+          "paragraph": 3,
+          "startWord": 49,
+          "endWord": 54,
+          "start": 40.695,
+          "end": 45.225,
+          "cues": [
+            {
+              "afterWord": 54,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "La semana siguiente deberán devolverlos",
+          "paragraph": 3,
+          "startWord": 55,
+          "endWord": 59,
+          "start": 45.225,
+          "end": 48.42,
+          "cues": []
+        },
+        {
+          "number": 14,
+          "text": "para que otros vecinos puedan disfrutarlos.",
+          "paragraph": 3,
+          "startWord": 60,
+          "endWord": 65,
+          "start": 48.42,
+          "end": 53.25,
+          "cues": [
+            {
+              "afterWord": 65,
+              "text": "Punto final"
+            }
+          ]
+        }
+      ]
+    },
+    "es-text-007-v1": {
+      "variant": "r912",
+      "label": "9–12 palabras",
+      "path": "assets/audio/texts/es/es007-four-v1/r912.mp3",
+      "seconds": 44.285,
+      "sha256": "8ece954b4de24416b4f898618619358569382e30610581880416b1fcb6b0c089",
+      "bytes": 355052,
+      "source": {
+        "batchId": "es005-es007-es012-repair-v1",
+        "requestHash": "684ae9a3a37dda2d99338ca6cad1d6f29afe9739c5c7a5812e22b29fec4ab51c",
+        "planHash": "ec63d7f440ef4979c8bf9eb9a4bb55885619708a1f8dd5f3f97907d55d9fe4c9",
+        "rawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5",
+        "range": [
+          53.25,
+          97.535
+        ],
+        "sampleRange": [
+          1278000,
+          2340840
+        ],
+        "pcmSha256": "2a8b10a841598be2d718448b711f9e4765b5c8bf3b0cce079e74c06b5adbfa82"
+      },
+      "fragments": [
+        {
+          "number": 1,
+          "text": "Quique prepara un almuerzo para compartir en el parque.",
+          "paragraph": 1,
+          "startWord": 1,
+          "endWord": 9,
+          "start": 0,
+          "end": 7.035,
+          "cues": [
+            {
+              "afterWord": 9,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Coloca pan y queso en una caja, junto a unas zanahorias y unas cerezas.",
+          "paragraph": 1,
+          "startWord": 10,
+          "endWord": 23,
+          "start": 7.035,
+          "end": 18.24,
+          "cues": [
+            {
+              "afterWord": 16,
+              "text": "Coma"
+            },
+            {
+              "afterWord": 23,
+              "text": "Punto y aparte"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Cuando llega, busca a sus amigos cerca de la fuente.",
+          "paragraph": 2,
+          "startWord": 24,
+          "endWord": 33,
+          "start": 18.24,
+          "end": 26.235,
+          "cues": [
+            {
+              "afterWord": 25,
+              "text": "Coma"
+            },
+            {
+              "afterWord": 33,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Entre todos extienden una manta en una zona de sombra.",
+          "paragraph": 2,
+          "startWord": 34,
+          "endWord": 43,
+          "start": 26.235,
+          "end": 31.83,
+          "cues": [
+            {
+              "afterWord": 43,
+              "text": "Punto y aparte"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Cada uno prueba algo distinto y recoge sus restos.",
+          "paragraph": 3,
+          "startWord": 44,
+          "endWord": 52,
+          "start": 31.83,
+          "end": 36.81,
+          "cues": [
+            {
+              "afterWord": 52,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Antes de marcharse, comprueban que la zona ha quedado limpia.",
+          "paragraph": 3,
+          "startWord": 53,
+          "endWord": 62,
+          "start": 36.81,
+          "end": 44.285,
+          "cues": [
+            {
+              "afterWord": 55,
+              "text": "Coma"
+            },
+            {
+              "afterWord": 62,
+              "text": "Punto final"
+            }
+          ]
+        }
+      ]
+    },
+    "es-text-012-v1": {
+      "variant": "r23",
+      "label": "2–3 palabras",
+      "path": "assets/audio/texts/es/es012-four-v1/r23.mp3",
+      "seconds": 62.725,
+      "sha256": "bf712e84c3df400b9c29ed711ce3cc21b75acd42acc078fdd705caf81aa08043",
+      "bytes": 502508,
+      "source": {
+        "batchId": "es005-es007-es012-repair-v1",
+        "requestHash": "684ae9a3a37dda2d99338ca6cad1d6f29afe9739c5c7a5812e22b29fec4ab51c",
+        "planHash": "ec63d7f440ef4979c8bf9eb9a4bb55885619708a1f8dd5f3f97907d55d9fe4c9",
+        "rawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5",
+        "range": [
+          97.535,
+          160.26
+        ],
+        "sampleRange": [
+          2340840,
+          3846240
+        ],
+        "pcmSha256": "48ece266c2ed926b6b984d5febc8bdf66ff1b696c59d98e1d8bd84a86bb8168b"
+      },
+      "fragments": [
+        {
+          "number": 1,
+          "text": "Ayer, la clase",
+          "paragraph": 1,
+          "startWord": 1,
+          "endWord": 3,
+          "start": 0,
+          "end": 4.45,
+          "cues": [
+            {
+              "afterWord": 1,
+              "text": "Coma"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "decidió preparar",
+          "paragraph": 1,
+          "startWord": 4,
+          "endWord": 5,
+          "start": 4.45,
+          "end": 7.03,
+          "cues": []
+        },
+        {
+          "number": 3,
+          "text": "una obra de teatro.",
+          "paragraph": 1,
+          "startWord": 6,
+          "endWord": 9,
+          "start": 7.03,
+          "end": 10.96,
+          "cues": [
+            {
+              "afterWord": 9,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Algunos alumnos",
+          "paragraph": 1,
+          "startWord": 10,
+          "endWord": 11,
+          "start": 10.96,
+          "end": 13.135,
+          "cues": []
+        },
+        {
+          "number": 5,
+          "text": "escribieron el principio",
+          "paragraph": 1,
+          "startWord": 12,
+          "endWord": 14,
+          "start": 13.135,
+          "end": 15.52,
+          "cues": []
+        },
+        {
+          "number": 6,
+          "text": "y otros buscaron",
+          "paragraph": 1,
+          "startWord": 15,
+          "endWord": 17,
+          "start": 15.52,
+          "end": 17.515,
+          "cues": []
+        },
+        {
+          "number": 7,
+          "text": "telas para hacer",
+          "paragraph": 1,
+          "startWord": 18,
+          "endWord": 20,
+          "start": 17.515,
+          "end": 19.36,
+          "cues": []
+        },
+        {
+          "number": 8,
+          "text": "los disfraces.",
+          "paragraph": 1,
+          "startWord": 21,
+          "endWord": 22,
+          "start": 19.36,
+          "end": 22.435,
+          "cues": [
+            {
+              "afterWord": 22,
+              "text": "Punto y aparte"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Hoy ensayan",
+          "paragraph": 2,
+          "startWord": 23,
+          "endWord": 24,
+          "start": 22.435,
+          "end": 24.655,
+          "cues": []
+        },
+        {
+          "number": 10,
+          "text": "en el aula",
+          "paragraph": 2,
+          "startWord": 25,
+          "endWord": 27,
+          "start": 24.655,
+          "end": 26.8,
+          "cues": []
+        },
+        {
+          "number": 11,
+          "text": "y prueban",
+          "paragraph": 2,
+          "startWord": 28,
+          "endWord": 29,
+          "start": 26.8,
+          "end": 28.84,
+          "cues": []
+        },
+        {
+          "number": 12,
+          "text": "cómo se escuchan",
+          "paragraph": 2,
+          "startWord": 30,
+          "endWord": 32,
+          "start": 28.84,
+          "end": 31.285,
+          "cues": []
+        },
+        {
+          "number": 13,
+          "text": "las voces.",
+          "paragraph": 2,
+          "startWord": 33,
+          "endWord": 34,
+          "start": 31.285,
+          "end": 35.12504,
+          "cues": [
+            {
+              "afterWord": 34,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "La maestra",
+          "paragraph": 2,
+          "startWord": 35,
+          "endWord": 36,
+          "start": 35.12504,
+          "end": 36.685,
+          "cues": []
+        },
+        {
+          "number": 15,
+          "text": "les ha pedido",
+          "paragraph": 2,
+          "startWord": 37,
+          "endWord": 39,
+          "start": 36.685,
+          "end": 38.215,
+          "cues": []
+        },
+        {
+          "number": 16,
+          "text": "que hablen despacio",
+          "paragraph": 2,
+          "startWord": 40,
+          "endWord": 42,
+          "start": 38.215,
+          "end": 39.79,
+          "cues": []
+        },
+        {
+          "number": 17,
+          "text": "y miren al público.",
+          "paragraph": 2,
+          "startWord": 43,
+          "endWord": 46,
+          "start": 39.79,
+          "end": 42.91,
+          "cues": [
+            {
+              "afterWord": 46,
+              "text": "Punto y aparte"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "text": "Si mañana",
+          "paragraph": 3,
+          "startWord": 47,
+          "endWord": 48,
+          "start": 42.91,
+          "end": 44.32,
+          "cues": []
+        },
+        {
+          "number": 19,
+          "text": "terminaran a tiempo,",
+          "paragraph": 3,
+          "startWord": 49,
+          "endWord": 51,
+          "start": 44.32,
+          "end": 46.81004,
+          "cues": [
+            {
+              "afterWord": 51,
+              "text": "Coma"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "text": "podrían invitar",
+          "paragraph": 3,
+          "startWord": 52,
+          "endWord": 53,
+          "start": 46.81004,
+          "end": 48.805,
+          "cues": []
+        },
+        {
+          "number": 21,
+          "text": "a otra clase.",
+          "paragraph": 3,
+          "startWord": 54,
+          "endWord": 56,
+          "start": 48.805,
+          "end": 52.615,
+          "cues": [
+            {
+              "afterWord": 56,
+              "text": "Punto y seguido"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "Cuando lleguen",
+          "paragraph": 3,
+          "startWord": 57,
+          "endWord": 58,
+          "start": 52.615,
+          "end": 54.32504,
+          "cues": []
+        },
+        {
+          "number": 23,
+          "text": "los invitados,",
+          "paragraph": 3,
+          "startWord": 59,
+          "endWord": 60,
+          "start": 54.32504,
+          "end": 57.41504,
+          "cues": [
+            {
+              "afterWord": 60,
+              "text": "Coma"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "todos estarán preparados",
+          "paragraph": 3,
+          "startWord": 61,
+          "endWord": 63,
+          "start": 57.41504,
+          "end": 59.77004,
+          "cues": []
+        },
+        {
+          "number": 25,
+          "text": "para empezar.",
+          "paragraph": 3,
+          "startWord": 64,
+          "endWord": 65,
+          "start": 59.77004,
+          "end": 62.725,
+          "cues": [
+            {
+              "afterWord": 65,
+              "text": "Punto final"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sourceReadingsPreserved": 9,
+  "originalSources": [
+    {
+      "entryId": "es-text-005-v1",
+      "code": "ES005",
+      "variant": "r45",
+      "originalBatchId": "es005-four-rhythms-v1",
+      "originalRequestHash": "4d284e927c926115faabe975ce58247519a2212f3cdb47e84879961c4208a5e9",
+      "planHash": "330aa6f066fee04bcbaee0510d68b387aa3f5b48c2638fddd1f743af9b49efb7",
+      "originalRawSha256": "060eb823c4b2396fc344199d34d54c20d71b660625c2b1974056c2c2048d30fd",
+      "sourceTextSha256": "ea194a2e00381ac77cf92f91d99bad0e56b25643b0e515fdbe76d54e010c6a83"
+    },
+    {
+      "entryId": "es-text-007-v1",
+      "code": "ES007",
+      "variant": "r912",
+      "originalBatchId": "es007-four-rhythms-v1",
+      "originalRequestHash": "c556f74561b473d8a73a94a8c53bf9a4f629d067f700edb49b9ef37b7cdd7781",
+      "planHash": "a24cdeeda5c42f56e689bb93e6c7af715454edcea87d90a8f5bf2044fbc4761b",
+      "originalRawSha256": "9319280d8da3e39d9ecd515afda3254ac7f3f6a9432ef370ad822d4f05e0b148",
+      "sourceTextSha256": "fb3a3a4bfa3322ecc55869b6003ca381ca0f246887f189a7b2dcceaa246e7b41"
+    },
+    {
+      "entryId": "es-text-012-v1",
+      "code": "ES012",
+      "variant": "r23",
+      "originalBatchId": "es012-four-rhythms-v1",
+      "originalRequestHash": "c4cc9a1c3d07cbb717ef039e757f84b949adb34324df8a4a151ec67b4c9c4b8f",
+      "planHash": "5f02b20c612eb16d0d110dc87fbfb7ccc34c0f4f5e83312a416b140fa2684ad4",
+      "originalRawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650",
+      "sourceTextSha256": "d85e1efdda445a037371dae25e74a99b423a351574923c4afdbb333950b374e9"
+    }
+  ],
+  "pronunciationValidated": false
+}

@@ -13,7 +13,8 @@ function recorded(item,record,receipt){
 }
 function held(item,attempt,hold){
  if(!hold)return false;
- if(hold.status!=='needs-audio-review'||hold.publishPilot!==false||hold.regenerationAuthorized!==false||!hold.reason||attempt?.status!=='received'||attempt.requestHash!==item.requestHash||attempt.planHash!==item.planHash||hold.requestHash!==item.requestHash||hold.planHash!==item.planHash||hold.rawSha256!==attempt.rawSha256)throw Error('El lot apartat no correspon a una presa rebuda i identificada.');
+ if(!['needs-audio-review','resolved-by-authorized-repair'].includes(hold.status)||hold.publishPilot!==false||hold.regenerationAuthorized!==false||!hold.reason||attempt?.status!=='received'||attempt.requestHash!==item.requestHash||attempt.planHash!==item.planHash||hold.requestHash!==item.requestHash||hold.planHash!==item.planHash||hold.rawSha256!==attempt.rawSha256)throw Error('El lot apartat no correspon a una presa rebuda i identificada.');
+ if(hold.status==='resolved-by-authorized-repair'){const r=hold.resolution;if(!r?.batchId||![r.requestHash,r.planHash,r.rawSha256].every(hash=>/^[a-f0-9]{64}$/.test(hash))||!hold.affectedVariants.includes(r.variant))throw Error('La resolució del lot apartat no té procedència.');return false;}
  return true;
 }
 module.exports={slot,recorded,held};

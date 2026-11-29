@@ -1,5 +1,10 @@
 # Historial
 
+## 1.53.1 · 29 de novembre de 2026
+
+- ES005, ES007 i ES012 amb els quatre ritmes disponibles: tres lectures corregides en una sola petició d’Aoede i nou lectures bones conservades dels originals.
+- Procedència i empremta per versió; les anotacions de revisió identifiquen la presa de cada lectura i no es vinculen a un muntatge anterior. La pronunciació continua pendent d’audició docent.
+
 ## 1.53 · 28 de novembre de 2026
 
 - Escaletes CA007–CA012 i ES001–ES012 aprovades: producció progressiva de divuit lots amb Aoede i quatre ritmes, dos minuts entre enviaments i un màxim compartit de deu peticions per dia de quota.

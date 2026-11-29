@@ -259,6 +259,7 @@
     }
   });
   const releases = [
+    ['1.53.1', '2026-11-29', [t("ES005, ES007 i ES012 amb les lectures corregides d’Aoede. Un sol lot per a les tres correccions, conservant les altres nou lectures originals i la procedència de cada versió.")]],
     ['1.53', '2026-11-28', [t("Producció progressiva de CA007–CA012 i ES001–ES012 amb Aoede i quatre ritmes. Àudios disponibles per revisar i fer dictats; dos minuts entre lots i deu peticions diàries compartides.")]],
     ['1.52', '2026-11-28', [t("Textos CA007–CA012 i ES001–ES012 validats. Setanta-dues escaletes per revisar i proposta de divuit lots amb durada estimada, sense síntesi.")]],
     ['1.51', '2026-11-28', [t("Divuit propostes de Frases per validar: sis en català i dotze en castellà, amb tots els focus disponibles i mots ressaltats. Sense síntesi.")]],

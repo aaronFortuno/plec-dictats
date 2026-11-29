@@ -1,6 +1,6 @@
 {
   "id": "es007-four-rhythms-v1",
-  "status": "needs-audio-review",
+  "status": "resolved-by-authorized-repair",
   "reviewedAt": "2026-11-29T08:39:53.445Z",
   "publishPilot": false,
   "regenerationAuthorized": false,
@@ -26,5 +26,13 @@
     "nextRecognizedStart": 169.59,
     "availableGapSeconds": 0.69,
     "note": "Nou mots absents entre dos avisos de puntuació separats per 0,69 s. Cap validació de pronunciació de les altres versions."
+  },
+  "resolvedAt": "2026-11-29T09:17:11.132Z",
+  "resolution": {
+    "batchId": "es005-es007-es012-repair-v1",
+    "requestHash": "684ae9a3a37dda2d99338ca6cad1d6f29afe9739c5c7a5812e22b29fec4ab51c",
+    "planHash": "ec63d7f440ef4979c8bf9eb9a4bb55885619708a1f8dd5f3f97907d55d9fe4c9",
+    "rawSha256": "a52d9ebeae7f61019f9b4f47c2e42ae3b5b0e836c3d4d2f74122ed8a0df825b5",
+    "variant": "r912"
   }
 }
