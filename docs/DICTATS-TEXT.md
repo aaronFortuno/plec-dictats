@@ -395,3 +395,14 @@ La presa original queda conservada i identificada a `audio/texts/batches/es005-f
 ES006 s’ha comprovat i publicat. ES007 presenta una altra omissió inicial, a r912: «Quique prepara un almuerzo para compartir en el parque». El final de la lectura anterior arriba a 168,90 s i l’avís següent «Punto y seguido» comença a 169,59 s, sense els nou mots. També queda apartat amb SHA i evidències a `es007-four-rhythms-v1-hold.json`. Cap petició repetida ni correcció sintetitzada; la producció continua amb ES008–ES012.
 
 ES008 conserva el text complet (cobertura ASR 99,70 %). A r23 F10–F11 la síntesi connecta «busca un pingüino» sense la pausa demanada. `es008-four-rhythms-v1-timing-review.json` proposa el punt 26,70 s entre «busca» i «un», explícitament pendent d’audició. És un temps d’aturada dins de l’MP3 complet de la variant: no s’eliminen mostres ni s’enganxen altres preses. No implica una regeneració ni validació de pronunciació.
+
+
+### Resultat de la tanda autoritzada · 29/11/2026
+
+Els divuit lots s’han rebut amb un únic POST cadascun i divuit IDs de proveïdor diferents. Deu peticions el 28/11 i vuit el 29/11; separació mínima observada entre POST: 120,181 segons. Quinze lots publicats, 60 MP3 nous: CA007–CA012, ES001–ES004, ES006 i ES008–ES011. La pronunciació continua pendent d’audició docent.
+
+ES005 (r45), ES007 (r912) i ES012 (r23) queden apartats amb preses originals i evidències, sense permís de regeneració. A ES012 falta parla identificable per a «escribieron el principio», fragment 5 de r23: entre «Algunos alumnos» i «y otros buscaron» hi ha un tram pràcticament silenciós. El reconeixement independent sobre el retall 13–22 s també omet els mateixos tres mots; els intervals de 250 ms entre 15,50 i 18,75 s tenen RMS inferior a 0,000627. No es força una alineació ni es publica una lectura incompleta.
+
+La cua acaba com `completed-with-held-batches`, amb aquests tres IDs explícits, i es tanca sense cap enviament pendent dins de l’encàrrec. Les correccions requeriran una nova autorització. L’auditoria local de les preses i el recompte és a `output/audio/phrase-production-v1/final-audit.json`; els manifests públics i els rebuts permeten verificar els quinze pilots publicats sense incloure els WAV al repositori.
+
+Validació final del 29/11: 66 comprovacions locals superades, sense errors, amb càrrega real de les 60 gravacions noves publicades, entrada al dictat en les dues llengües, PDF i escaletes, hashes i fronteres estimades explícitament pendents d’audició. Auditoria de les divuit preses originals i divuit IDs diferents, una sola petició per lot. Els tres lots apartats no s’ofereixen com a dictats orals complets. No s’ha comprovat el desplegament remot.

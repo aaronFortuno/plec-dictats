@@ -1,0 +1,35 @@
+{
+  "id": "es012-four-rhythms-v1",
+  "status": "needs-audio-review",
+  "reviewedAt": "2026-11-29T08:53:20.616Z",
+  "publishPilot": false,
+  "regenerationAuthorized": false,
+  "requestHash": "c4cc9a1c3d07cbb717ef039e757f84b949adb34324df8a4a151ec67b4c9c4b8f",
+  "planHash": "5f02b20c612eb16d0d110dc87fbfb7ccc34c0f4f5e83312a416b140fa2684ad4",
+  "rawSha256": "c223c272890bc33fdbdb818e303575d6894c476b1258550bdf6d12c767489650",
+  "affectedVariants": [
+    "r23"
+  ],
+  "affectedFragments": [
+    5
+  ],
+  "reason": "La lectura r23 no conté parla identificable per als mots escribieron el principio; el tram corresponent és pràcticament silenciós. No es publica ni es regenera.",
+  "expectedText": "escribieron el principio",
+  "evidence": {
+    "alignment": "local Vosk Spanish, full take and independent crop",
+    "unmatchedSpokenTokens": [
+      16,
+      18
+    ],
+    "previousRecognizedText": "Algunos alumnos",
+    "previousRecognizedEnd": 15.51,
+    "nextRecognizedText": "y otros buscaron",
+    "nextRecognizedStart": 18.93,
+    "quietInterval": [
+      15.5,
+      18.75
+    ],
+    "maximumQuarterSecondRms": 0.000627,
+    "note": "El reconeixement local sobre el retall 13–22 s també passa directament de Algunos alumnos a y otros buscaron. L’àudio original i la resta de lectures es conserven sense canvis."
+  }
+}
