@@ -1,6 +1,6 @@
 .of-print-shell {
   box-sizing: border-box;
-  width: min(100%, var(--of-gallery-width));
+  width: min(100%, var(--of-shell-width));
   margin-inline: auto;
   padding-inline: var(--of-gallery-gutter);
 }

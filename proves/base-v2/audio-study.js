@@ -1,5 +1,5 @@
-import { createThemePreference } from './interface-preferences.js?v=0.16.0';
-import { mountTooltips } from './tooltips.js?v=0.16.0';
+import { createThemePreference } from './interface-preferences.js?v=0.16.1';
+import { mountTooltips } from './tooltips.js?v=0.16.1';
 
 export function mountStudyTheme() {
   mountTooltips();

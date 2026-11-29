@@ -1,9 +1,9 @@
-import { mountAudioRate } from './audio-rate.js?v=0.16.0';
-import { mountAudioStudy } from './audio-study.js?v=0.16.0';
+import { mountAudioRate } from './audio-rate.js?v=0.16.1';
+import { mountAudioStudy } from './audio-study.js?v=0.16.1';
 import { drawStudyWords, phraseSamples, phraseStudyParts, plecStudyLink, plecStudySettings, studyWritingPause, varieties,
-  wordCounts, wordGroups, wordRates, phraseRates } from './plec-study-data.js?v=0.16.0';
-import { mountStudyPlayback, plecStudySteps, sampleAudio } from './study-playback.js?v=0.16.0';
-import { clampPrintMargin, printFonts, printMarginDefaults, printMarginKeys, setPrintMargin } from './print-controls.js?v=0.16.0';
+  wordCounts, wordGroups, wordRates, phraseRates } from './plec-study-data.js?v=0.16.1';
+import { mountStudyPlayback, plecStudySteps, sampleAudio } from './study-playback.js?v=0.16.1';
+import { clampPrintMargin, printFonts, printMarginDefaults, printMarginKeys, setPrintMargin } from './print-controls.js?v=0.16.1';
 
 const study = mountAudioStudy();
 const { form, play, progress } = study;

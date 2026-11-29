@@ -2,7 +2,7 @@
   --of-header-height: 64px;
   --of-footer-height: 48px;
   --of-gutter: 24px;
-  --of-shell-width: 1680px;
+  --of-shell-width: 1800px;
   --of-gap: 12px;
   --of-motion: 220ms;
   --of-tooltip-delay: 750ms;
@@ -14,6 +14,10 @@
   --of-muted: var(--muted, var(--quiet, #52645b));
   --of-border: var(--line, #d8ded2);
   --of-accent: var(--accent, #a44631);
+}
+
+@media screen {
+  :root:has(.of-header:not([hidden])) { scrollbar-gutter: stable; }
 }
 
 .of-header, .of-footer {
